@@ -8937,30 +8937,7 @@
 "cef3f3e3f3b3f0e7",
 "eb7ff0e5f6f5e5c4"
 ],
-"resumen_pendiente": [
-{
-"precio": 595,
-"municipio": "Artés",
-"barrio": "",
-"metros": 50,
-"habitaciones": 2,
-"particular": true,
-"url": "https://www.fotocasa.es/es/alquiler/vivienda/artes/aire-acondicionado-jardin-terraza-ascensor-amueblado/191518329/d",
-"motivo": "",
-"color": ""
-},
-{
-"precio": 944,
-"municipio": "Vic",
-"barrio": "Caputxins - Ambulatori",
-"metros": 133,
-"habitaciones": 3,
-"particular": false,
-"url": "https://www.fotocasa.es/es/alquiler/vivienda/vic/calefaccion-parking-terraza-ascensor-amueblado/191522172/d",
-"motivo": "",
-"color": ""
-}
-],
+"resumen_pendiente": [],
 "contactados": [
 {
 "destino": "a075c86b283127e5",
@@ -9079,5 +9056,5 @@
 "f5dd8fe3f408a054",
 "fbdd081c3053b31c"
 ],
-"ultimo_resumen": "2026-11-27"
+"ultimo_resumen": "2026-11-28"
 }
