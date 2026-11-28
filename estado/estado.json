@@ -8876,6 +8876,21 @@
 ],
 "particular": false,
 "url": "https://www.habitaclia.com/alquiler/duplex/calle-bellmunt/caputxins-ambulatori/vic/3ad3ed44-afe7-4b14-932f-1bdcc6935f02/d"
+},
+{
+"clave": "habitaclia:0153c3d0-1c7a-4f27-9ab5-f25a43c1a203",
+"municipio": "mollet del valles",
+"precio": 650,
+"metros": 64,
+"barrio": "plana lledo",
+"habitaciones": 3,
+"telefono": "f6097fa2277f3b3a",
+"fotos": [
+"1b35b5855955cc48",
+"33adc9ceceac9c8d"
+],
+"particular": true,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-borrell-23/plana-lledo/mollet-del-valles/0153c3d0-1c7a-4f27-9ab5-f25a43c1a203/d"
 }
 ],
 "correos": {
@@ -9050,6 +9065,7 @@
 "3acdb04a15e2e7ba",
 "3afc06f9c4a47514",
 "45b21f9ef3240498",
+"4ae954af4bc81fce",
 "64e10e1c6326fc8f",
 "65e5dc7d0ea47785",
 "719d509afac34551",
