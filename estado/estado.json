@@ -9041,6 +9041,36 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/amueblado/191527113/d"
+},
+{
+"clave": "habitaclia:af5e123e-7a55-404f-b91e-825dae412240",
+"municipio": "barcelona",
+"precio": 999,
+"metros": 55,
+"barrio": "les corts",
+"habitaciones": 2,
+"telefono": "691835c78efc4039",
+"fotos": [
+"3f75b4b4b0707a78",
+"0000888a89c10901"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/duplex/carrer-de-felipe-de-paz-16-y-18/les-corts/barcelona-capital/af5e123e-7a55-404f-b91e-825dae412240/d"
+},
+{
+"clave": "habitaclia:66480041-b19b-4dc1-be3f-b7a5d010e846",
+"municipio": "cerdanyola del valles",
+"precio": 650,
+"metros": 64,
+"barrio": "centre - cordelles",
+"habitaciones": 2,
+"telefono": "f1896944b6ac89a1",
+"fotos": [
+"18497d6627a12d2f",
+"07070f236c7573cf"
+],
+"particular": true,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-sant-antoni-11/centre-cordelles/cerdanyola-del-valles/66480041-b19b-4dc1-be3f-b7a5d010e846/d"
 }
 ],
 "correos": {
