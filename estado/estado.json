@@ -8891,6 +8891,21 @@
 ],
 "particular": true,
 "url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-borrell-23/plana-lledo/mollet-del-valles/0153c3d0-1c7a-4f27-9ab5-f25a43c1a203/d"
+},
+{
+"clave": "fotocasa:191525429",
+"municipio": "barcelona",
+"precio": 900,
+"metros": 35,
+"barrio": "el camp de l'arpa del clot",
+"habitaciones": 1,
+"telefono": "",
+"fotos": [
+"691f25a6a21b1213",
+"4a16b8b318f6d6ce"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/calefaccion-amueblado/191525429/d"
 }
 ],
 "correos": {
