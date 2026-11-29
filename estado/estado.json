@@ -8981,6 +8981,51 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/no-amueblado/191508572/d"
+},
+{
+"clave": "habitaclia:17616edc-a9ae-4b6d-8874-1c4614568479",
+"municipio": "barcelona",
+"precio": 948,
+"metros": 81,
+"barrio": "sants - montjuic",
+"habitaciones": 2,
+"telefono": "5085ff4e5fa54da4",
+"fotos": [
+"2769d999b8b999c8",
+"71656775332165e5"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/roser/sants-montjuic/barcelona-capital/17616edc-a9ae-4b6d-8874-1c4614568479/d"
+},
+{
+"clave": "habitaclia:b75a86d2-4ac1-4b8e-be67-4688ba4f5ee3",
+"municipio": "barcelona",
+"precio": 842,
+"metros": 61,
+"barrio": "nou barris",
+"habitaciones": 3,
+"telefono": "f7d4e0587f4b02e8",
+"fotos": [
+"010e5e72ba9e323a",
+"0f0c8323b3391c1f"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-dels-nou-pins/nou-barris/barcelona-capital/b75a86d2-4ac1-4b8e-be67-4688ba4f5ee3/d"
+},
+{
+"clave": "fotocasa:190897236",
+"municipio": "barcelona",
+"precio": 948,
+"metros": 81,
+"barrio": "el poble sec - parc de montjuic",
+"habitaciones": 2,
+"telefono": "5085ff4e5fa54da4",
+"fotos": [
+"2769d999b8b999c8",
+"71656775332165e5"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-calefaccion/190897236/d"
 }
 ],
 "correos": {
