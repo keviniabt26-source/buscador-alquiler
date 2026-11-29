@@ -9117,30 +9117,7 @@
 "cef3f3e3f3b3f0e7",
 "eb7ff0e5f6f5e5c4"
 ],
-"resumen_pendiente": [
-{
-"precio": 700,
-"municipio": "Vilassar de Mar",
-"barrio": "Centre",
-"metros": 68,
-"habitaciones": 3,
-"particular": true,
-"url": "https://www.habitaclia.com/alquiler/planta-intermedia/avinguda-montevideo-128/centre/vilassar-de-mar/0a8d21c7-7d17-44e1-9517-83c5222cbb5f/d",
-"motivo": "",
-"color": ""
-},
-{
-"precio": 880,
-"municipio": "Vilanova i la Geltrú",
-"barrio": "Barri del Mar",
-"metros": 50,
-"habitaciones": 1,
-"particular": true,
-"url": "https://www.habitaclia.com/alquiler/planta-intermedia/passeig-maritim-98/barri-del-mar/vilanova-i-la-geltru/ac87bf37-830e-41c8-b48d-d5176c1db00f/d",
-"motivo": "",
-"color": ""
-}
-],
+"resumen_pendiente": [],
 "contactados": [
 {
 "destino": "a075c86b283127e5",
@@ -9260,5 +9237,5 @@
 "f5dd8fe3f408a054",
 "fbdd081c3053b31c"
 ],
-"ultimo_resumen": "2026-11-28"
+"ultimo_resumen": "2026-11-29"
 }
