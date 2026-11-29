@@ -8906,6 +8906,66 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/calefaccion-amueblado/191525429/d"
+},
+{
+"clave": "habitaclia:583a7928-5af4-4ee3-88bf-b41e3c550ee8",
+"municipio": "barcelona",
+"precio": 950,
+"metros": 50,
+"barrio": "eixample",
+"habitaciones": 1,
+"telefono": "",
+"fotos": [
+"715397961c8c8796",
+"6171707070f00e17"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/eixample/barcelona-capital/583a7928-5af4-4ee3-88bf-b41e3c550ee8/d"
+},
+{
+"clave": "habitaclia:a504f36f-35d9-45f5-bbb6-7362236ec904",
+"municipio": "barcelona",
+"precio": 900,
+"metros": 35,
+"barrio": "sant marti",
+"habitaciones": 1,
+"telefono": "",
+"fotos": [
+"691f25a6a21b1213",
+"4a16b8b318f6d6ce"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/sant-marti/barcelona-capital/a504f36f-35d9-45f5-bbb6-7362236ec904/d"
+},
+{
+"clave": "habitaclia:0a8d21c7-7d17-44e1-9517-83c5222cbb5f",
+"municipio": "vilassar de mar",
+"precio": 700,
+"metros": 68,
+"barrio": "centre",
+"habitaciones": 3,
+"telefono": "b5ddda465e695ec2",
+"fotos": [
+"161427272627474b",
+"c109304343633373"
+],
+"particular": true,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/avinguda-montevideo-128/centre/vilassar-de-mar/0a8d21c7-7d17-44e1-9517-83c5222cbb5f/d"
+},
+{
+"clave": "habitaclia:ac87bf37-830e-41c8-b48d-d5176c1db00f",
+"municipio": "vilanova i la geltru",
+"precio": 880,
+"metros": 50,
+"barrio": "barri del mar",
+"habitaciones": 1,
+"telefono": "b93fb3bcb4ce30b0",
+"fotos": [
+"c3979687c7660606",
+"33b7256d65a583c9"
+],
+"particular": true,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/passeig-maritim-98/barri-del-mar/vilanova-i-la-geltru/ac87bf37-830e-41c8-b48d-d5176c1db00f/d"
 }
 ],
 "correos": {
@@ -8913,7 +8973,7 @@
 },
 "errores_seguidos": {
 "habitaclia": 0,
-"fotocasa": 0,
+"fotocasa": 1,
 "milanuncios": 1,
 "pisoscom": 0
 },
@@ -8952,7 +9012,30 @@
 "cef3f3e3f3b3f0e7",
 "eb7ff0e5f6f5e5c4"
 ],
-"resumen_pendiente": [],
+"resumen_pendiente": [
+{
+"precio": 700,
+"municipio": "Vilassar de Mar",
+"barrio": "Centre",
+"metros": 68,
+"habitaciones": 3,
+"particular": true,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/avinguda-montevideo-128/centre/vilassar-de-mar/0a8d21c7-7d17-44e1-9517-83c5222cbb5f/d",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 880,
+"municipio": "Vilanova i la Geltrú",
+"barrio": "Barri del Mar",
+"metros": 50,
+"habitaciones": 1,
+"particular": true,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/passeig-maritim-98/barri-del-mar/vilanova-i-la-geltru/ac87bf37-830e-41c8-b48d-d5176c1db00f/d",
+"motivo": "",
+"color": ""
+}
+],
 "contactados": [
 {
 "destino": "a075c86b283127e5",
