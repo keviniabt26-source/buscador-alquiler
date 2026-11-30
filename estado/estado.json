@@ -11925,6 +11925,21 @@
 "fotos": [],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/l-hospitalet-de-llobregat/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191540955/d"
+},
+{
+"clave": "fotocasa:191535821",
+"municipio": "manresa",
+"precio": 650,
+"metros": 86,
+"barrio": "centre - passeig i rodalies",
+"habitaciones": 1,
+"telefono": "",
+"fotos": [
+"3676373f6daf8e64",
+"333313138383819d"
+],
+"particular": true,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/manresa/calefaccion-ascensor-amueblado/191535821/d"
 }
 ],
 "correos": {
@@ -11984,7 +11999,19 @@
 "eb7ff0e5f6f5e5c4",
 "fe1864348c387e3e"
 ],
-"resumen_pendiente": [],
+"resumen_pendiente": [
+{
+"precio": 650,
+"municipio": "Manresa",
+"barrio": "Centre - Passeig i Rodalies",
+"metros": 86,
+"habitaciones": 1,
+"particular": true,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/manresa/calefaccion-ascensor-amueblado/191535821/d",
+"motivo": "",
+"color": ""
+}
+],
 "contactados": [
 {
 "destino": "a075c86b283127e5",
