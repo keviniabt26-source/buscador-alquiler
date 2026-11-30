@@ -9621,6 +9621,35 @@
 ],
 "particular": true,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-ascensor-no-amueblado/191531968/d"
+},
+{
+"clave": "fotocasa:191538288",
+"municipio": "la roca del valles",
+"precio": 646,
+"metros": 55,
+"barrio": "",
+"habitaciones": 2,
+"telefono": "5f7798b45257b436",
+"fotos": [
+"1f0b468e16366765",
+"663698191ddf9707"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/la-roca-del-valles/terraza-no-amueblado/191538288/d"
+},
+{
+"clave": "pisoscom:661380243.455500",
+"municipio": "terrassa",
+"precio": 814,
+"metros": 73,
+"barrio": "centre (terrassa)",
+"habitaciones": 3,
+"telefono": "",
+"fotos": [
+"cef8466666706283"
+],
+"particular": false,
+"url": "https://www.pisos.com/alquilar/piso-terrassa_centre08221-661380243_455500/"
 }
 ],
 "correos": {
@@ -9753,6 +9782,17 @@
 "habitaciones": 3,
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/badalona/no-amueblado/191537238/d",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 646,
+"municipio": "La Roca del Vallès",
+"barrio": "",
+"metros": 55,
+"habitaciones": 2,
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/la-roca-del-valles/terraza-no-amueblado/191538288/d",
 "motivo": "",
 "color": ""
 }
