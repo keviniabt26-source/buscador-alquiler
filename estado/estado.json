@@ -9248,6 +9248,65 @@
 ],
 "particular": false,
 "url": "https://www.pisos.com/alquilar/piso-sants_badal-69243209736_996146/"
+},
+{
+"clave": "fotocasa:191535876",
+"municipio": "calella",
+"precio": 750,
+"metros": 52,
+"barrio": "",
+"habitaciones": 2,
+"telefono": "09fa8a61797ff1b0",
+"fotos": [
+"e37c1dcd4deeed8a",
+"8ce1569db49f1f0d"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/calella/aire-acondicionado-ascensor-amueblado-piscina/191535876/d"
+},
+{
+"clave": "fotocasa:191535852",
+"municipio": "barcelona",
+"precio": 990,
+"metros": 32,
+"barrio": "sant pere, sta. caterina i la ribera",
+"habitaciones": 1,
+"telefono": "",
+"fotos": [
+"2e2f357534333333",
+"939313272763674d"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-calefaccion-ascensor-amueblado-television-internet/191535852/d"
+},
+{
+"clave": "fotocasa:191535751",
+"municipio": "sabadell",
+"precio": 850,
+"metros": 63,
+"barrio": "centre",
+"habitaciones": 1,
+"telefono": "115ecb19292da221",
+"fotos": [
+"47671b373b27373f",
+"4d4b4b4b4b8b8b0b"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/sabadell/aire-acondicionado-calefaccion-no-amueblado/191535751/d"
+},
+{
+"clave": "pisoscom:69245902472.518056",
+"municipio": "calella",
+"precio": 750,
+"metros": 52,
+"barrio": "calella",
+"habitaciones": 2,
+"telefono": "",
+"fotos": [
+"7f1c9dcc4decebed"
+],
+"particular": false,
+"url": "https://www.pisos.com/alquilar/apartamento-calella_centro_urbano08370-69245902472_518056/"
 }
 ],
 "correos": {
@@ -9314,6 +9373,17 @@
 "habitaciones": 1,
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/llinars-del-valles/calefaccion-zona-comunitaria-television-internet-no-amueblado/191533391/d",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 750,
+"municipio": "Calella",
+"barrio": "",
+"metros": 52,
+"habitaciones": 2,
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/calella/aire-acondicionado-ascensor-amueblado-piscina/191535876/d",
 "motivo": "",
 "color": ""
 }
