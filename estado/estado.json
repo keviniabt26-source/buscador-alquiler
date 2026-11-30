@@ -9322,6 +9322,246 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/granollers/aire-acondicionado-calefaccion-ascensor-no-amueblado/191536037/d"
+},
+{
+"clave": "habitaclia:927a65f0-02c8-4f68-9361-38571b94d6e1",
+"municipio": "terrassa",
+"precio": 820,
+"metros": 86,
+"barrio": "ponent",
+"habitaciones": 2,
+"telefono": "7d30ab4f25d3afc9",
+"fotos": [
+"9aabbbb9b3b8ac85",
+"c30bce0b32e6c2d6"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/ponent/terrassa/927a65f0-02c8-4f68-9361-38571b94d6e1/d"
+},
+{
+"clave": "habitaclia:ad4f2375-8cd2-48f3-8e8b-78e68dcb9367",
+"municipio": "mataro",
+"precio": 803,
+"metros": 93,
+"barrio": "centre",
+"habitaciones": 4,
+"telefono": "c3b53e8da675fb54",
+"fotos": [
+"0f068ba199d9d9c8",
+"9c68eae3f030b4d2"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-mossen-ramon-fornells/centre/mataro/ad4f2375-8cd2-48f3-8e8b-78e68dcb9367/d"
+},
+{
+"clave": "habitaclia:bf172ae7-d53b-4b14-b961-46c7b1ef9519",
+"municipio": "barcelona",
+"precio": 852,
+"metros": 84,
+"barrio": "horta - guinardo",
+"habitaciones": 3,
+"telefono": "b9b6fab424e6188e",
+"fotos": [
+"27351d4d44674755",
+"3f1e1e1e9e9e8dc9"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-padilla/horta-guinardo/barcelona-capital/bf172ae7-d53b-4b14-b961-46c7b1ef9519/d"
+},
+{
+"clave": "habitaclia:e09b71a9-50b1-46e3-8a8e-47daca4f6626",
+"municipio": "granollers",
+"precio": 995,
+"metros": 74,
+"barrio": "centre",
+"habitaciones": 2,
+"telefono": "bd7e152ef9a75966",
+"fotos": [
+"7d3d6f6f673f2f5f",
+"3c363838bcb49c1f"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-sastre/centre/granollers/e09b71a9-50b1-46e3-8a8e-47daca4f6626/d"
+},
+{
+"clave": "habitaclia:4440b47b-9100-4d25-affb-3d7cfd9a00bf",
+"municipio": "santa coloma de gramenet",
+"precio": 799,
+"metros": 73,
+"barrio": "les oliveres",
+"habitaciones": 3,
+"telefono": "fa8b90641773cfa9",
+"fotos": [
+"3001adada5cc0d34",
+"1d0b8bc3c3c3e3e3"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-tarragona/les-oliveres/santa-coloma-de-gramenet/4440b47b-9100-4d25-affb-3d7cfd9a00bf/d"
+},
+{
+"clave": "habitaclia:ffa3ac89-0ca2-4082-83f9-23c1b0f536b9",
+"municipio": "barcelona",
+"precio": 934,
+"metros": 57,
+"barrio": "sant andreu",
+"habitaciones": 3,
+"telefono": "8957c98c2d2272da",
+"fotos": [
+"3f5f5e8e1e7e6f4f",
+"7f7ff97b3f7f9f3e"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/de-pons-i-gallarza/sant-andreu/barcelona-capital/ffa3ac89-0ca2-4082-83f9-23c1b0f536b9/d"
+},
+{
+"clave": "habitaclia:447fb84f-5b99-4d0d-89a3-9cda22af8bbc",
+"municipio": "sant celoni",
+"precio": 700,
+"metros": 71,
+"barrio": "",
+"habitaciones": 1,
+"telefono": "e2f65cf5a9ea3e11",
+"fotos": [
+"f6e6c7cbebe3e3c7",
+"717171313131f173"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/atico/sant-celoni/447fb84f-5b99-4d0d-89a3-9cda22af8bbc/d"
+},
+{
+"clave": "habitaclia:51fd761a-bdb9-4f6e-ba8d-bb11f6ffa67c",
+"municipio": "sabadell",
+"precio": 850,
+"metros": 63,
+"barrio": "centre - sant oleguer",
+"habitaciones": 1,
+"telefono": "115ecb19292da221",
+"fotos": [
+"47671b373b27373f",
+"4d4b4b4b4b8b8b0b"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/centre-sant-oleguer/sabadell/51fd761a-bdb9-4f6e-ba8d-bb11f6ffa67c/d"
+},
+{
+"clave": "habitaclia:82c61d9a-67a9-4623-ae68-9a503e06fbd2",
+"municipio": "llinars del valles",
+"precio": 810,
+"metros": 60,
+"barrio": "",
+"habitaciones": 1,
+"telefono": "2efb2b490237c8b2",
+"fotos": [
+"7f8f1f13137f8f0f",
+"0b1d1d1d3d1d0f0b"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/llinars-del-valles/82c61d9a-67a9-4623-ae68-9a503e06fbd2/d"
+},
+{
+"clave": "habitaclia:122ac494-0fc3-4370-9391-33951519942e",
+"municipio": "calella",
+"precio": 750,
+"metros": 52,
+"barrio": "",
+"habitaciones": 2,
+"telefono": "09fa8a61797ff1b0",
+"fotos": [
+"e37c1dcd4deeed8a",
+"8ce1569db49f1f0d"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/apartamento/calella/122ac494-0fc3-4370-9391-33951519942e/d"
+},
+{
+"clave": "habitaclia:5709eed2-93ed-4907-afe9-47283cdd1d28",
+"municipio": "barcelona",
+"precio": 870,
+"metros": 51,
+"barrio": "horta - guinardo",
+"habitaciones": 2,
+"telefono": "e06c6b4004b2cf02",
+"fotos": [
+"ddd9ddbc98868a88",
+"1919119192d7c749"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/horta-guinardo/barcelona-capital/5709eed2-93ed-4907-afe9-47283cdd1d28/d"
+},
+{
+"clave": "habitaclia:fc53f24a-b54e-470b-b6e5-c6afe0e8e8c4",
+"municipio": "sant feliu de llobregat",
+"precio": 837,
+"metros": 79,
+"barrio": "roses - castellbell",
+"habitaciones": 2,
+"telefono": "250288bca6ee6048",
+"fotos": [
+"0396c486d3a36663",
+"773727d4f0e0b436"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/roses-castellbell/sant-feliu-de-llobregat/fc53f24a-b54e-470b-b6e5-c6afe0e8e8c4/d"
+},
+{
+"clave": "habitaclia:1f4adebd-8557-4cd9-a7dc-11df41dba945",
+"municipio": "cornella de llobregat",
+"precio": 900,
+"metros": 39,
+"barrio": "riera",
+"habitaciones": 1,
+"telefono": "31b6bc5cabc928e8",
+"fotos": [
+"a0821c1b4b92868e",
+"0f1f9fc7c7e0feff"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/riera/cornella-de-llobregat/1f4adebd-8557-4cd9-a7dc-11df41dba945/d"
+},
+{
+"clave": "fotocasa:191536219",
+"municipio": "mataro",
+"precio": 803,
+"metros": 93,
+"barrio": "centre",
+"habitaciones": 4,
+"telefono": "c3b53e8da675fb54",
+"fotos": [
+"0f068ba199d9d9c8",
+"9c68eae3f030b4d2"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/mataro/calefaccion-zona-comunitaria-ascensor-amueblado-se-aceptan-mascotas-internet/191536219/d"
+},
+{
+"clave": "fotocasa:191536155",
+"municipio": "sant celoni",
+"precio": 700,
+"metros": 71,
+"barrio": "",
+"habitaciones": 1,
+"telefono": "e2f65cf5a9ea3e11",
+"fotos": [
+"f6e6c7cbebe3e3c7",
+"717171313131f173"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/sant-celoni/aire-acondicionado-calefaccion-terraza/191536155/d"
+},
+{
+"clave": "fotocasa:191536102",
+"municipio": "cornella de llobregat",
+"precio": 900,
+"metros": 39,
+"barrio": "riera",
+"habitaciones": 1,
+"telefono": "31b6bc5cabc928e8",
+"fotos": [
+"a0821c1b4b92868e",
+"0f1f9fc7c7e0feff"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/cornella-de-llobregat/riera/191536102/d"
 }
 ],
 "correos": {
@@ -9410,6 +9650,28 @@
 "habitaciones": 2,
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/granollers/aire-acondicionado-calefaccion-ascensor-no-amueblado/191536037/d",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 803,
+"municipio": "Mataró",
+"barrio": "Centre",
+"metros": 93,
+"habitaciones": 4,
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-mossen-ramon-fornells/centre/mataro/ad4f2375-8cd2-48f3-8e8b-78e68dcb9367/d",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 700,
+"municipio": "Sant Celoni",
+"barrio": "",
+"metros": 71,
+"habitaciones": 1,
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/atico/sant-celoni/447fb84f-5b99-4d0d-89a3-9cda22af8bbc/d",
 "motivo": "",
 "color": ""
 }
