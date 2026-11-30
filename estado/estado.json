@@ -9071,6 +9071,21 @@
 ],
 "particular": true,
 "url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-sant-antoni-11/centre-cordelles/cerdanyola-del-valles/66480041-b19b-4dc1-be3f-b7a5d010e846/d"
+},
+{
+"clave": "habitaclia:591d561b-2adc-45f4-b14d-bcc36964e5f5",
+"municipio": "cardedeu",
+"precio": 950,
+"metros": 110,
+"barrio": "",
+"habitaciones": 3,
+"telefono": "f040d4d8dc12db4d",
+"fotos": [
+"2101475c5f2d0e37",
+"e8eae78fe1acee7b"
+],
+"particular": true,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/cardedeu/591d561b-2adc-45f4-b14d-bcc36964e5f5/d"
 }
 ],
 "correos": {
@@ -9117,7 +9132,19 @@
 "cef3f3e3f3b3f0e7",
 "eb7ff0e5f6f5e5c4"
 ],
-"resumen_pendiente": [],
+"resumen_pendiente": [
+{
+"precio": 950,
+"municipio": "Cardedeu",
+"barrio": "",
+"metros": 110,
+"habitaciones": 3,
+"particular": true,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/cardedeu/591d561b-2adc-45f4-b14d-bcc36964e5f5/d",
+"motivo": "",
+"color": ""
+}
+],
 "contactados": [
 {
 "destino": "a075c86b283127e5",
