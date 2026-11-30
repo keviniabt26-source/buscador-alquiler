@@ -9576,6 +9576,36 @@
 ],
 "particular": false,
 "url": "https://www.pisos.com/alquilar/piso-sant_andreu_barrio-69215833610_109200/"
+},
+{
+"clave": "fotocasa:191537326",
+"municipio": "vilafranca del penedes",
+"precio": 825,
+"metros": 59,
+"barrio": "la girada",
+"habitaciones": 2,
+"telefono": "19d2d5c0f7bdcc3b",
+"fotos": [
+"82eee6e6e6ecde6e",
+"20303030b0000000"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/vilafranca-del-penedes/calefaccion-parking-zona-comunitaria-ascensor/191537326/d"
+},
+{
+"clave": "fotocasa:191537238",
+"municipio": "badalona",
+"precio": 785,
+"metros": 65,
+"barrio": "pomar",
+"habitaciones": 3,
+"telefono": "29305ef7565b3ecb",
+"fotos": [
+"99535b5857531916",
+"0ecece4e461e5f4f"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/badalona/no-amueblado/191537238/d"
 }
 ],
 "correos": {
@@ -9686,6 +9716,28 @@
 "habitaciones": 1,
 "particular": false,
 "url": "https://www.habitaclia.com/alquiler/atico/sant-celoni/447fb84f-5b99-4d0d-89a3-9cda22af8bbc/d",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 825,
+"municipio": "Vilafranca del Penedès",
+"barrio": "La Girada",
+"metros": 59,
+"habitaciones": 2,
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/vilafranca-del-penedes/calefaccion-parking-zona-comunitaria-ascensor/191537326/d",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 785,
+"municipio": "Badalona",
+"barrio": "Pomar",
+"metros": 65,
+"habitaciones": 3,
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/badalona/no-amueblado/191537238/d",
 "motivo": "",
 "color": ""
 }
