@@ -11295,6 +11295,636 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191540890/d"
+},
+{
+"clave": "habitaclia:339edaec-a092-48a3-aafc-53fbf12b3c7d",
+"municipio": "barcelona",
+"precio": 605,
+"metros": 89,
+"barrio": "eixample",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"761d390d7ce6ce4c"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-pau-claris-80/eixample/barcelona-capital/339edaec-a092-48a3-aafc-53fbf12b3c7d/d"
+},
+{
+"clave": "habitaclia:bf384bf2-89cd-40ae-a229-39433fca8926",
+"municipio": "barcelona",
+"precio": 605,
+"metros": 89,
+"barrio": "horta - guinardo",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"761d390d7ce6ce4c"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/ronda-del-guinardo-78/horta-guinardo/barcelona-capital/bf384bf2-89cd-40ae-a229-39433fca8926/d"
+},
+{
+"clave": "habitaclia:e2850f73-db1b-46a9-a185-1a2956f5781c",
+"municipio": "granollers",
+"precio": 605,
+"metros": 89,
+"barrio": "sota el cami ral",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"761d390d7ce6ce4c"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-navarra-61/sota-el-cami-ral/granollers/e2850f73-db1b-46a9-a185-1a2956f5781c/d"
+},
+{
+"clave": "habitaclia:b8a44aa8-5b4e-4d08-9ec9-a254174c18cd",
+"municipio": "viladecans",
+"precio": 605,
+"metros": 89,
+"barrio": "torrent ballester",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"87060637234b59f5"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-salvador-barone-111/torrent-ballester/viladecans/b8a44aa8-5b4e-4d08-9ec9-a254174c18cd/d"
+},
+{
+"clave": "habitaclia:f962d2a7-8627-429a-92da-3e7673e6de1b",
+"municipio": "terrassa",
+"precio": 814,
+"metros": 73,
+"barrio": "centre",
+"habitaciones": 3,
+"telefono": "3840ff94073f3f89",
+"fotos": [
+"cef8426666706283",
+"0c0d9485a0d9fdf5"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/calle-del-vall/centre/terrassa/f962d2a7-8627-429a-92da-3e7673e6de1b/d"
+},
+{
+"clave": "habitaclia:0ab810b6-4ac9-4a3d-b5d4-50dfa7266101",
+"municipio": "l'hospitalet de llobregat",
+"precio": 605,
+"metros": 89,
+"barrio": "collblanc - la torrassa",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"18787c3c391a8a9f"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/placa-cadi-110/collblanc-la-torrassa/l-hospitalet-de-llobregat/0ab810b6-4ac9-4a3d-b5d4-50dfa7266101/d"
+},
+{
+"clave": "habitaclia:0fc60036-ccec-448e-9d32-b3bd73f75f15",
+"municipio": "barcelona",
+"precio": 605,
+"metros": 89,
+"barrio": "sant marti",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"4481230b1b3b3a3e",
+"18787c3c391a8a9f"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/gran-via-de-les-corts-catalanes-983/sant-marti/barcelona-capital/0fc60036-ccec-448e-9d32-b3bd73f75f15/d"
+},
+{
+"clave": "habitaclia:34a69ed4-bc9f-48ba-93b8-67afaf19192d",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "eixample",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"7c0383d09cc8c2e3"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-del-consell-de-cent-315/eixample/barcelona-capital/34a69ed4-bc9f-48ba-93b8-67afaf19192d/d"
+},
+{
+"clave": "habitaclia:59801632-2b4c-462a-8329-eda592c824dd",
+"municipio": "barcelona",
+"precio": 605,
+"metros": 89,
+"barrio": "les corts",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"18787c3c391a8a9f"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-del-doctor-august-pi-i-sunyer-9/les-corts/barcelona-capital/59801632-2b4c-462a-8329-eda592c824dd/d"
+},
+{
+"clave": "habitaclia:b0f0c32e-3135-424a-b2d0-aff4758cb8b0",
+"municipio": "barcelona",
+"precio": 605,
+"metros": 89,
+"barrio": "sants - montjuic",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"f7f3e3e73737361e"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/avinguda-del-paral-lel-103/sants-montjuic/barcelona-capital/b0f0c32e-3135-424a-b2d0-aff4758cb8b0/d"
+},
+{
+"clave": "habitaclia:cc64e130-e145-40ad-8110-dc65db2167d9",
+"municipio": "barcelona",
+"precio": 605,
+"metros": 89,
+"barrio": "sarria - sant gervasi",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-vilana-4b/sarria-sant-gervasi/barcelona-capital/cc64e130-e145-40ad-8110-dc65db2167d9/d"
+},
+{
+"clave": "habitaclia:1e55d0f0-55dd-4cba-b351-45c96d016efc",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "ciutat vella",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"b3b3868e8f06a3f0",
+"d9d8cdcdcfcf1999"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-dels-escudellers-18/ciutat-vella/barcelona-capital/1e55d0f0-55dd-4cba-b351-45c96d016efc/d"
+},
+{
+"clave": "habitaclia:49190e1f-58df-418f-b3f0-47322d35263c",
+"municipio": "barcelona",
+"precio": 405,
+"metros": 40,
+"barrio": "ciutat vella",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/passeig-de-joan-de-borbo-69/ciutat-vella/barcelona-capital/49190e1f-58df-418f-b3f0-47322d35263c/d"
+},
+{
+"clave": "habitaclia:7087f8c3-b69c-41f7-9fe0-6ac9f49750cf",
+"municipio": "terrassa",
+"precio": 605,
+"metros": 89,
+"barrio": "ponent",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-marconi-32/ponent/terrassa/7087f8c3-b69c-41f7-9fe0-6ac9f49750cf/d"
+},
+{
+"clave": "habitaclia:8765f2c6-cf1a-409d-b696-daf59d5a8d04",
+"municipio": "esplugues de llobregat",
+"precio": 605,
+"metros": 89,
+"barrio": "el centre",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"a4a4a4b4a448b2e6"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-santiago-rusinol-32/el-centre/esplugues-de-llobregat/8765f2c6-cf1a-409d-b696-daf59d5a8d04/d"
+},
+{
+"clave": "habitaclia:8bba8332-b046-4b00-9574-ee5b66c04732",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "horta - guinardo",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-del-tajo-57/horta-guinardo/barcelona-capital/8bba8332-b046-4b00-9574-ee5b66c04732/d"
+},
+{
+"clave": "habitaclia:9288fd5b-a631-4c40-aac6-a07edba76fac",
+"municipio": "barcelona",
+"precio": 405,
+"metros": 40,
+"barrio": "ciutat vella",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"a5a786660c0c0e4e",
+"0f878f8787076d6e"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-balboa-2/ciutat-vella/barcelona-capital/9288fd5b-a631-4c40-aac6-a07edba76fac/d"
+},
+{
+"clave": "habitaclia:97f1a6d0-8e2c-409f-8102-a1215afd10b4",
+"municipio": "l'hospitalet de llobregat",
+"precio": 605,
+"metros": 89,
+"barrio": "la florida - les planes",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-bobiles-51/la-florida-les-planes/l-hospitalet-de-llobregat/97f1a6d0-8e2c-409f-8102-a1215afd10b4/d"
+},
+{
+"clave": "habitaclia:e4d64761-4987-4ca6-b130-a04390d35f26",
+"municipio": "viladecans",
+"precio": 605,
+"metros": 89,
+"barrio": "centre",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"a4a4a4b4a448b2e6"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-del-dos-de-maig-41/centre/viladecans/e4d64761-4987-4ca6-b130-a04390d35f26/d"
+},
+{
+"clave": "habitaclia:f1ab9eb9-252c-4279-b580-a4dc581c5b75",
+"municipio": "terrassa",
+"precio": 605,
+"metros": 89,
+"barrio": "ponent",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"a4a4a4b4a448b2e6"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-galileu-266/ponent/terrassa/f1ab9eb9-252c-4279-b580-a4dc581c5b75/d"
+},
+{
+"clave": "habitaclia:0352fb0b-c46a-4430-8dfc-f32d2774b6d9",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "sants - montjuic",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"a7a44445c5a91386"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-del-roser-28/sants-montjuic/barcelona-capital/0352fb0b-c46a-4430-8dfc-f32d2774b6d9/d"
+},
+{
+"clave": "habitaclia:1f805e8c-c753-4d46-935e-8cf82c5c8d05",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "eixample",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"ed73f3f1f9f3f3c0"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-balmes-10/eixample/barcelona-capital/1f805e8c-c753-4d46-935e-8cf82c5c8d05/d"
+},
+{
+"clave": "habitaclia:2c0f819d-e2c9-40d8-88c8-fcdd11ada93c",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "eixample",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"121131b6b686da92",
+"e091caccccb8bcd4"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-balmes-104/eixample/barcelona-capital/2c0f819d-e2c9-40d8-88c8-fcdd11ada93c/d"
+},
+{
+"clave": "habitaclia:3c308057-8eff-49c8-9483-9653a5f86d67",
+"municipio": "rubi",
+"precio": 505,
+"metros": 70,
+"barrio": "ca n'oriol",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"7c0383d09cc8c2e3"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-girona-14/ca-n-oriol/rubi/3c308057-8eff-49c8-9483-9653a5f86d67/d"
+},
+{
+"clave": "habitaclia:517415bd-81c9-4ba6-8dfd-eac11b0e7709",
+"municipio": "l'hospitalet de llobregat",
+"precio": 505,
+"metros": 70,
+"barrio": "collblanc - la torrassa",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"121131b6b686da92"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-del-montseny-140/collblanc-la-torrassa/l-hospitalet-de-llobregat/517415bd-81c9-4ba6-8dfd-eac11b0e7709/d"
+},
+{
+"clave": "habitaclia:65447b6e-0220-4e7e-b0b2-003b1025f67f",
+"municipio": "sabadell",
+"precio": 605,
+"metros": 89,
+"barrio": "centre - sant oleguer",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-l-escola-pia-65/centre-sant-oleguer/sabadell/65447b6e-0220-4e7e-b0b2-003b1025f67f/d"
+},
+{
+"clave": "habitaclia:67c347fc-ac7c-432e-b862-118c8c8534de",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "eixample",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"c18fde63b3f0989c"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-casp-74/eixample/barcelona-capital/67c347fc-ac7c-432e-b862-118c8c8534de/d"
+},
+{
+"clave": "habitaclia:77dc3505-56dc-4b0f-86a6-e564fb3fcf01",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "eixample",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-sardenya-334/eixample/barcelona-capital/77dc3505-56dc-4b0f-86a6-e564fb3fcf01/d"
+},
+{
+"clave": "habitaclia:819b2210-f670-4aa3-9af2-717b3d921c3f",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "eixample",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"a7a44445c5a91386"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-la-diputacio-45/eixample/barcelona-capital/819b2210-f670-4aa3-9af2-717b3d921c3f/d"
+},
+{
+"clave": "habitaclia:824905d6-91e2-4cfb-9ddf-727324dbcf60",
+"municipio": "badalona",
+"precio": 505,
+"metros": 70,
+"barrio": "centre",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"121131b6b686da92"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-del-dos-de-maig-20/centre/badalona/824905d6-91e2-4cfb-9ddf-727324dbcf60/d"
+},
+{
+"clave": "habitaclia:92601995-7f50-4b85-9158-0b0faac2e50b",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "horta - guinardo",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"3cb0a62624b7cf41"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-sant-antoni-maria-claret-173/horta-guinardo/barcelona-capital/92601995-7f50-4b85-9158-0b0faac2e50b/d"
+},
+{
+"clave": "habitaclia:970c130c-776e-493e-b02c-6751c4069b2b",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "eixample",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"7636263636068ecc"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-tarragona-86/eixample/barcelona-capital/970c130c-776e-493e-b02c-6751c4069b2b/d"
+},
+{
+"clave": "habitaclia:a7191201-43ea-44d0-a993-62fcf6836282",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "eixample",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"7b1291d3539391bb",
+"d9d8cdcdcfcf1999"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-manso-40/eixample/barcelona-capital/a7191201-43ea-44d0-a993-62fcf6836282/d"
+},
+{
+"clave": "habitaclia:b9d6abcd-c390-486a-a9e6-d150257418f7",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "gracia",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"d9d8cdcdcfcf1999"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-ventallo-48/gracia/barcelona-capital/b9d6abcd-c390-486a-a9e6-d150257418f7/d"
+},
+{
+"clave": "habitaclia:d9abb653-4b70-43d8-bd9b-f2196ccf92b9",
+"municipio": "sabadell",
+"precio": 505,
+"metros": 70,
+"barrio": "centre - sant oleguer",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"c18fde63b3f0989c"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-del-marques-de-comillas-9/centre-sant-oleguer/sabadell/d9abb653-4b70-43d8-bd9b-f2196ccf92b9/d"
+},
+{
+"clave": "habitaclia:0e321240-b81f-41be-9c83-92d0a8dcd248",
+"municipio": "badalona",
+"precio": 405,
+"metros": 40,
+"barrio": "centre",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"11c1c1d3a38705a7"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/avinguda-de-marti-pujol-1/centre/badalona/0e321240-b81f-41be-9c83-92d0a8dcd248/d"
+},
+{
+"clave": "habitaclia:3a45f910-e8cf-4298-bd3f-cc8b34a07528",
+"municipio": "barcelona",
+"precio": 405,
+"metros": 40,
+"barrio": "eixample",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-roger-de-lluria-58/eixample/barcelona-capital/3a45f910-e8cf-4298-bd3f-cc8b34a07528/d"
+},
+{
+"clave": "habitaclia:8722b43e-27c0-4ac4-81d2-3d69050d9002",
+"municipio": "barcelona",
+"precio": 405,
+"metros": 40,
+"barrio": "sants - montjuic",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"11c1c1d3a38705a7",
+"7076323636303109"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-puig-i-xoriguer-45/sants-montjuic/barcelona-capital/8722b43e-27c0-4ac4-81d2-3d69050d9002/d"
+},
+{
+"clave": "habitaclia:9f1a4224-3ff2-493c-ae33-e2d9b674f15c",
+"municipio": "igualada",
+"precio": 405,
+"metros": 40,
+"barrio": "centre",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"78743de1393eb9b9"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-santa-caterina-27/centre/igualada/9f1a4224-3ff2-493c-ae33-e2d9b674f15c/d"
+},
+{
+"clave": "habitaclia:ac91214c-8a01-489a-a6df-3ca0309c1041",
+"municipio": "granollers",
+"precio": 405,
+"metros": 40,
+"barrio": "centre",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-barcelona-98/centre/granollers/ac91214c-8a01-489a-a6df-3ca0309c1041/d"
+},
+{
+"clave": "habitaclia:d1ac9221-c386-4c31-b29f-535e66dbaa77",
+"municipio": "santa coloma de gramenet",
+"precio": 505,
+"metros": 70,
+"barrio": "llati",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"7636263636068ecc"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-verdi-9/llati/santa-coloma-de-gramenet/d1ac9221-c386-4c31-b29f-535e66dbaa77/d"
+},
+{
+"clave": "habitaclia:dee74287-5584-4de6-a557-0eff206a72c0",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "eixample",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"ec47676379743417",
+"67717763cbf57476"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-d-arago-113/eixample/barcelona-capital/dee74287-5584-4de6-a557-0eff206a72c0/d"
+},
+{
+"clave": "habitaclia:f8f59260-8077-4777-86b7-3097abb1f572",
+"municipio": "barcelona",
+"precio": 605,
+"metros": 89,
+"barrio": "gracia",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/travessera-de-gracia-222/gracia/barcelona-capital/f8f59260-8077-4777-86b7-3097abb1f572/d"
+},
+{
+"clave": "habitaclia:6b7400fb-0ec8-4948-b453-d4adab314989",
+"municipio": "sant feliu de llobregat",
+"precio": 605,
+"metros": 89,
+"barrio": "mas llui",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"87060637234b59f5"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-general-manso/mas-llui/sant-feliu-de-llobregat/6b7400fb-0ec8-4948-b453-d4adab314989/d"
+},
+{
+"clave": "fotocasa:191540971",
+"municipio": "viladecans",
+"precio": 605,
+"metros": 89,
+"barrio": "torrent ballester",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"87060637234b59f5"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/viladecans/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191540971/d"
+},
+{
+"clave": "fotocasa:191540955",
+"municipio": "l'hospitalet de llobregat",
+"precio": 605,
+"metros": 89,
+"barrio": "la florida",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/l-hospitalet-de-llobregat/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191540955/d"
 }
 ],
 "correos": {
@@ -11322,11 +11952,13 @@
 "196424040b072426",
 "1c111727577363f1",
 "1e4b1f715849199c",
+"1efabae6e7e9c9c9",
 "1f05a5c6c6e3c3b3",
 "2d282c2425383066",
 "2f0a1233148c8d9d",
 "3313570323e03c7e",
 "3979610e0649c98c",
+"3bd76372e3e5eaca",
 "3c1b333d6262bc3e",
 "3d1d3519e8f0c0d8",
 "3e5e5efefab8909a",
@@ -11341,6 +11973,7 @@
 "7232323836d6c871",
 "7cececeecece8be9",
 "86c34554c2fb7bc3",
+"8a2c081878d93969",
 "b82838383e3e3f3f",
 "c143c31a193e3d1b",
 "c349494141c9e961",
