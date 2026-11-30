@@ -9650,6 +9650,66 @@
 ],
 "particular": false,
 "url": "https://www.pisos.com/alquilar/piso-terrassa_centre08221-661380243_455500/"
+},
+{
+"clave": "fotocasa:191538916",
+"municipio": "sabadell",
+"precio": 405,
+"metros": 40,
+"barrio": "centre",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"6323237373078323",
+"cfcfcfdfdece6ee9"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/sabadell/ascensor-amueblado-se-aceptan-mascotas/191538916/d"
+},
+{
+"clave": "fotocasa:191538832",
+"municipio": "barcelona",
+"precio": 405,
+"metros": 40,
+"barrio": "dreta de l'eixample",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"e0e0a4a4a0809e94",
+"7cececeecece8be9"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/ascensor-amueblado-se-aceptan-mascotas/191538832/d"
+},
+{
+"clave": "fotocasa:191538784",
+"municipio": "barcelona",
+"precio": 405,
+"metros": 40,
+"barrio": "el raval",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"cfeeecdc58da3e2e",
+"662e2a2024220826"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/ascensor-amueblado-se-aceptan-mascotas/191538784/d"
+},
+{
+"clave": "fotocasa:191538770",
+"municipio": "mataro",
+"precio": 505,
+"metros": 70,
+"barrio": "centre",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"1efabae6e7e9c9c9",
+"d1dbdb47393b1399"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/mataro/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191538770/d"
 }
 ],
 "correos": {
@@ -9793,6 +9853,17 @@
 "habitaciones": 2,
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/la-roca-del-valles/terraza-no-amueblado/191538288/d",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 505,
+"municipio": "Mataró",
+"barrio": "Centre",
+"metros": 70,
+"habitaciones": 2,
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/mataro/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191538770/d",
 "motivo": "",
 "color": ""
 }
