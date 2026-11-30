@@ -11035,6 +11035,93 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191540384/d"
+},
+{
+"clave": "fotocasa:191540659",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "dreta de l'eixample",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"7c0383d09cc8c2e3"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191540659/d"
+},
+{
+"clave": "fotocasa:191540646",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "la nova esquerra de l'eixample",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"7636263636068ecc"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191540646/d"
+},
+{
+"clave": "fotocasa:191540640",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "barri gotic",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"b3b3868e8f06a3f0",
+"d9d8cdcdcfcf1999"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191540640/d"
+},
+{
+"clave": "fotocasa:191540632",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "dreta de l'eixample",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"121131b6b686da92",
+"e091caccccb8bcd4"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191540632/d"
+},
+{
+"clave": "fotocasa:191540609",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "el guinardo",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"3cb0a62624b7cf41",
+"1efabae6e7e9c9c9"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191540609/d"
+},
+{
+"clave": "fotocasa:191540600",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "dreta de l'eixample",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"c18fde63b3f0989c"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191540600/d"
 }
 ],
 "correos": {
@@ -11091,195 +11178,7 @@
 "eb7ff0e5f6f5e5c4",
 "fe1864348c387e3e"
 ],
-"resumen_pendiente": [
-{
-"precio": 950,
-"municipio": "Cardedeu",
-"barrio": "",
-"metros": 110,
-"habitaciones": 3,
-"particular": true,
-"url": "https://www.habitaclia.com/alquiler/planta-intermedia/cardedeu/591d561b-2adc-45f4-b14d-bcc36964e5f5/d",
-"motivo": "",
-"color": ""
-},
-{
-"precio": 810,
-"municipio": "Llinars del Vallès",
-"barrio": "",
-"metros": 60,
-"habitaciones": 1,
-"particular": false,
-"url": "https://www.fotocasa.es/es/alquiler/vivienda/llinars-del-valles/calefaccion-zona-comunitaria-television-internet-no-amueblado/191533391/d",
-"motivo": "",
-"color": ""
-},
-{
-"precio": 750,
-"municipio": "Calella",
-"barrio": "",
-"metros": 52,
-"habitaciones": 2,
-"particular": false,
-"url": "https://www.fotocasa.es/es/alquiler/vivienda/calella/aire-acondicionado-ascensor-amueblado-piscina/191535876/d",
-"motivo": "",
-"color": ""
-},
-{
-"precio": 995,
-"municipio": "Granollers",
-"barrio": "Centre",
-"metros": 74,
-"habitaciones": 2,
-"particular": false,
-"url": "https://www.fotocasa.es/es/alquiler/vivienda/granollers/aire-acondicionado-calefaccion-ascensor-no-amueblado/191536037/d",
-"motivo": "",
-"color": ""
-},
-{
-"precio": 803,
-"municipio": "Mataró",
-"barrio": "Centre",
-"metros": 93,
-"habitaciones": 4,
-"particular": false,
-"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-mossen-ramon-fornells/centre/mataro/ad4f2375-8cd2-48f3-8e8b-78e68dcb9367/d",
-"motivo": "",
-"color": ""
-},
-{
-"precio": 700,
-"municipio": "Sant Celoni",
-"barrio": "",
-"metros": 71,
-"habitaciones": 1,
-"particular": false,
-"url": "https://www.habitaclia.com/alquiler/atico/sant-celoni/447fb84f-5b99-4d0d-89a3-9cda22af8bbc/d",
-"motivo": "",
-"color": ""
-},
-{
-"precio": 825,
-"municipio": "Vilafranca del Penedès",
-"barrio": "La Girada",
-"metros": 59,
-"habitaciones": 2,
-"particular": false,
-"url": "https://www.fotocasa.es/es/alquiler/vivienda/vilafranca-del-penedes/calefaccion-parking-zona-comunitaria-ascensor/191537326/d",
-"motivo": "",
-"color": ""
-},
-{
-"precio": 785,
-"municipio": "Badalona",
-"barrio": "Pomar",
-"metros": 65,
-"habitaciones": 3,
-"particular": false,
-"url": "https://www.fotocasa.es/es/alquiler/vivienda/badalona/no-amueblado/191537238/d",
-"motivo": "",
-"color": ""
-},
-{
-"precio": 646,
-"municipio": "La Roca del Vallès",
-"barrio": "",
-"metros": 55,
-"habitaciones": 2,
-"particular": false,
-"url": "https://www.fotocasa.es/es/alquiler/vivienda/la-roca-del-valles/terraza-no-amueblado/191538288/d",
-"motivo": "",
-"color": ""
-},
-{
-"precio": 505,
-"municipio": "Mataró",
-"barrio": "Centre",
-"metros": 70,
-"habitaciones": 2,
-"particular": false,
-"url": "https://www.fotocasa.es/es/alquiler/vivienda/mataro/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191538770/d",
-"motivo": "",
-"color": ""
-},
-{
-"precio": 405,
-"municipio": "Granollers",
-"barrio": "Sota el Cami Ral",
-"metros": 40,
-"habitaciones": 1,
-"particular": false,
-"url": "https://www.fotocasa.es/es/alquiler/vivienda/granollers/ascensor-amueblado-se-aceptan-mascotas/191539167/d",
-"motivo": "",
-"color": ""
-},
-{
-"precio": 850,
-"municipio": "Manresa",
-"barrio": "Centre - Passeig i Rodalies",
-"metros": 54,
-"habitaciones": 2,
-"particular": false,
-"url": "https://www.fotocasa.es/es/alquiler/vivienda/manresa/ascensor-no-amueblado/191539005/d",
-"motivo": "",
-"color": ""
-},
-{
-"precio": 605,
-"municipio": "Manresa",
-"barrio": "Centre - Passeig i Rodalies",
-"metros": 89,
-"habitaciones": 3,
-"particular": false,
-"url": "https://www.fotocasa.es/es/alquiler/vivienda/manresa/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191539786/d",
-"motivo": "",
-"color": ""
-},
-{
-"precio": 850,
-"municipio": "Canet de Mar",
-"barrio": "",
-"metros": 55,
-"habitaciones": 2,
-"particular": false,
-"url": "https://www.habitaclia.com/alquiler/planta-intermedia/canet-de-mar/e7182180-f173-450e-9437-7a5f947800e9/d",
-"motivo": "",
-"color": ""
-},
-{
-"precio": 605,
-"municipio": "El Masnou",
-"barrio": "Centre",
-"metros": 89,
-"habitaciones": 3,
-"particular": false,
-"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-sant-miquel-119/centre/el-masnou/6f62d201-2389-4c5d-9629-52fbf759f0ee/d",
-"motivo": "",
-"color": ""
-},
-{
-"precio": 605,
-"municipio": "El Prat de Llobregat",
-"barrio": "Estruch - Eixample",
-"metros": 89,
-"habitaciones": 3,
-"particular": false,
-"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-barcelona-32/estruch-eixample/el-prat-de-llobregat/97c82899-fe67-4565-808d-58ce81e6ca3f/d",
-"motivo": "",
-"color": ""
-},
-{
-"precio": 405,
-"municipio": "Igualada",
-"barrio": "Centre",
-"metros": 40,
-"habitaciones": 1,
-"particular": false,
-"url": "https://www.fotocasa.es/es/alquiler/vivienda/igualada/ascensor-amueblado-se-aceptan-mascotas/191540149/d",
-"motivo": "",
-"color": ""
-}
-],
+"resumen_pendiente": [],
 "contactados": [
 {
 "destino": "a075c86b283127e5",
@@ -11416,5 +11315,5 @@
 "f5dd8fe3f408a054",
 "fbdd081c3053b31c"
 ],
-"ultimo_resumen": "2026-11-29"
+"ultimo_resumen": "2026-11-30"
 }
