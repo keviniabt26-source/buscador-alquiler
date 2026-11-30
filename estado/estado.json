@@ -9307,6 +9307,21 @@
 ],
 "particular": false,
 "url": "https://www.pisos.com/alquilar/apartamento-calella_centro_urbano08370-69245902472_518056/"
+},
+{
+"clave": "fotocasa:191536037",
+"municipio": "granollers",
+"precio": 995,
+"metros": 74,
+"barrio": "centre",
+"habitaciones": 2,
+"telefono": "bd7e152ef9a75966",
+"fotos": [
+"7d3d6f6f673f2f5f",
+"3c363838bcb49c1f"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/granollers/aire-acondicionado-calefaccion-ascensor-no-amueblado/191536037/d"
 }
 ],
 "correos": {
@@ -9384,6 +9399,17 @@
 "habitaciones": 2,
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/calella/aire-acondicionado-ascensor-amueblado-piscina/191535876/d",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 995,
+"municipio": "Granollers",
+"barrio": "Centre",
+"metros": 74,
+"habitaciones": 2,
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/granollers/aire-acondicionado-calefaccion-ascensor-no-amueblado/191536037/d",
 "motivo": "",
 "color": ""
 }
