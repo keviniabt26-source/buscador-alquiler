@@ -10085,10 +10085,637 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191539560/d"
+},
+{
+"clave": "habitaclia:3255a52d-8f1e-47c1-87b4-91475f3e7b5d",
+"municipio": "manresa",
+"precio": 850,
+"metros": 54,
+"barrio": "centre - passeig i rodalies",
+"habitaciones": 2,
+"telefono": "16ba2e51b620777a",
+"fotos": [
+"3d1f0e2f9b03e7cf",
+"5a1d33222a39381c"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/calle-circumval-lacio/centre-passeig-i-rodalies/manresa/3255a52d-8f1e-47c1-87b4-91475f3e7b5d/d"
+},
+{
+"clave": "habitaclia:9eea3461-f860-4a78-bf85-1568712b3dd5",
+"municipio": "rubi",
+"precio": 850,
+"metros": 55,
+"barrio": "mercat",
+"habitaciones": 1,
+"telefono": "003b3e8f3ca1288d",
+"fotos": [
+"076d6d6de4868707",
+"76424ecec6ce0e2e"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/atico/via-lactia/mercat/rubi/9eea3461-f860-4a78-bf85-1568712b3dd5/d"
+},
+{
+"clave": "habitaclia:18c33b5c-8142-458b-9351-27949d67313c",
+"municipio": "la roca del valles",
+"precio": 646,
+"metros": 55,
+"barrio": "",
+"habitaciones": 2,
+"telefono": "5f7798b45257b436",
+"fotos": [
+"1f0b468e16366765",
+"663698191ddf9707"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/la-roca-del-valles/18c33b5c-8142-458b-9351-27949d67313c/d"
+},
+{
+"clave": "habitaclia:a8a1b567-66ce-4ba8-92d6-17d59d97aa29",
+"municipio": "terrassa",
+"precio": 505,
+"metros": 70,
+"barrio": "nord-oest",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"d9d8cdcdcfcf1999",
+"7b1291d3539391bb"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-pere-fizes-18/nord-oest/terrassa/a8a1b567-66ce-4ba8-92d6-17d59d97aa29/d"
+},
+{
+"clave": "habitaclia:ad4ef3de-d937-4431-a4ac-bc6e9ef3c644",
+"municipio": "badalona",
+"precio": 605,
+"metros": 89,
+"barrio": "centre",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"18787c3c391a8a9f"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/avinguda-de-marti-pujol-123/centre/badalona/ad4ef3de-d937-4431-a4ac-bc6e9ef3c644/d"
+},
+{
+"clave": "habitaclia:f867f561-5170-4fa9-ae41-d4af84d652df",
+"municipio": "manresa",
+"precio": 605,
+"metros": 89,
+"barrio": "centre - passeig i rodalies",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"761d390d7ce6ce4c",
+"18787c3c391a8a9f"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-del-bruc-106/centre-passeig-i-rodalies/manresa/f867f561-5170-4fa9-ae41-d4af84d652df/d"
+},
+{
+"clave": "habitaclia:e7182180-f173-450e-9437-7a5f947800e9",
+"municipio": "canet de mar",
+"precio": 850,
+"metros": 55,
+"barrio": "",
+"habitaciones": 2,
+"telefono": "adf570dec62d0ffc",
+"fotos": [
+"0e1d8c8c38f86cdc",
+"0f10114d41210303"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/canet-de-mar/e7182180-f173-450e-9437-7a5f947800e9/d"
+},
+{
+"clave": "habitaclia:6f62d201-2389-4c5d-9629-52fbf759f0ee",
+"municipio": "el masnou",
+"precio": 605,
+"metros": 89,
+"barrio": "centre",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-sant-miquel-119/centre/el-masnou/6f62d201-2389-4c5d-9629-52fbf759f0ee/d"
+},
+{
+"clave": "habitaclia:7ce534db-bbf8-44d6-b3a1-efa0b01a1f62",
+"municipio": "sabadell",
+"precio": 605,
+"metros": 89,
+"barrio": "centre - sant oleguer",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-narcis-giralt-11/centre-sant-oleguer/sabadell/7ce534db-bbf8-44d6-b3a1-efa0b01a1f62/d"
+},
+{
+"clave": "habitaclia:b23452be-2712-4740-b241-2135b08aa605",
+"municipio": "sant boi de llobregat",
+"precio": 505,
+"metros": 70,
+"barrio": "centre",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"ec47676379743417",
+"1efabae6e7e9c9c9"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-francesc-pi-i-margall-81/centre/sant-boi-de-llobregat/b23452be-2712-4740-b241-2135b08aa605/d"
+},
+{
+"clave": "habitaclia:b41ef18e-7d2f-4ee7-be29-6712ea11580c",
+"municipio": "sant cugat del valles",
+"precio": 405,
+"metros": 40,
+"barrio": "sant domenec",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-vic-5/sant-domenec/sant-cugat-del-valles/b41ef18e-7d2f-4ee7-be29-6712ea11580c/d"
+},
+{
+"clave": "habitaclia:de44623f-13e7-41a6-823d-ea7bceacfa58",
+"municipio": "vilanova i la geltru",
+"precio": 405,
+"metros": 40,
+"barrio": "centre vila",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"11c1c1d3a38705a7",
+"7076323636303109"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-josep-anselm-clave-10/centre-vila/vilanova-i-la-geltru/de44623f-13e7-41a6-823d-ea7bceacfa58/d"
+},
+{
+"clave": "habitaclia:de8852b0-cf9d-4bb5-a978-4845711d7574",
+"municipio": "santa coloma de gramenet",
+"precio": 405,
+"metros": 40,
+"barrio": "can mariner",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"75646421293313c2"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-mila-i-fontanals-34/can-mariner/santa-coloma-de-gramenet/de8852b0-cf9d-4bb5-a978-4845711d7574/d"
+},
+{
+"clave": "habitaclia:fc0ef2de-5c7f-40d1-bd68-7f40471953b5",
+"municipio": "l'hospitalet de llobregat",
+"precio": 605,
+"metros": 89,
+"barrio": "collblanc - la torrassa",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-graner-44/collblanc-la-torrassa/l-hospitalet-de-llobregat/fc0ef2de-5c7f-40d1-bd68-7f40471953b5/d"
+},
+{
+"clave": "habitaclia:0f9274cc-bb11-427f-8ec5-6d1fd798627f",
+"municipio": "castelldefels",
+"precio": 505,
+"metros": 70,
+"barrio": "centre",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"8d8c87052727c763"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-la-llibertat-17/centre/castelldefels/0f9274cc-bb11-427f-8ec5-6d1fd798627f/d"
+},
+{
+"clave": "habitaclia:13933fc9-e7c4-458c-b291-1b9c83bcc45e",
+"municipio": "terrassa",
+"precio": 505,
+"metros": 70,
+"barrio": "centre",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"d9d8cdcdcfcf1999"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-del-col-legi-18/centre/terrassa/13933fc9-e7c4-458c-b291-1b9c83bcc45e/d"
+},
+{
+"clave": "habitaclia:3ba3d1ae-a43e-4d2b-adad-605135dcc968",
+"municipio": "cornella de llobregat",
+"precio": 605,
+"metros": 89,
+"barrio": "la gavarra",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"1b87d9c9e1f44623"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-vista-alegre-39/la-gavarra/cornella-de-llobregat/3ba3d1ae-a43e-4d2b-adad-605135dcc968/d"
+},
+{
+"clave": "habitaclia:58f16354-9eea-42c9-9a0b-9655ee034929",
+"municipio": "santa coloma de gramenet",
+"precio": 505,
+"metros": 70,
+"barrio": "can mariner",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-camprodon-18/can-mariner/santa-coloma-de-gramenet/58f16354-9eea-42c9-9a0b-9655ee034929/d"
+},
+{
+"clave": "habitaclia:5f601177-508c-43bb-9649-4ad903d137ec",
+"municipio": "sant boi de llobregat",
+"precio": 505,
+"metros": 70,
+"barrio": "marianao",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"7c0383d09cc8c2e3",
+"121131b6b686da92"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-riera-baste-8/marianao/sant-boi-de-llobregat/5f601177-508c-43bb-9649-4ad903d137ec/d"
+},
+{
+"clave": "habitaclia:6e175456-b2da-49ef-94f9-b5868e1cff7a",
+"municipio": "sitges",
+"precio": 505,
+"metros": 70,
+"barrio": "centre",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"d9d8cdcdcfcf1999"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-sant-antoni-13/centre/sitges/6e175456-b2da-49ef-94f9-b5868e1cff7a/d"
+},
+{
+"clave": "habitaclia:97c82899-fe67-4565-808d-58ce81e6ca3f",
+"municipio": "el prat de llobregat",
+"precio": 605,
+"metros": 89,
+"barrio": "estruch - eixample",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"3bd76372e3e5eaca"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-barcelona-32/estruch-eixample/el-prat-de-llobregat/97c82899-fe67-4565-808d-58ce81e6ca3f/d"
+},
+{
+"clave": "habitaclia:a364788c-6e42-4e62-ae8d-cd583bad091f",
+"municipio": "badalona",
+"precio": 505,
+"metros": 70,
+"barrio": "port",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"7b1291d3539391bb",
+"1efabae6e7e9c9c9"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-la-industria-151/port/badalona/a364788c-6e42-4e62-ae8d-cd583bad091f/d"
+},
+{
+"clave": "habitaclia:d4693b90-093d-4139-ad36-257c0971bdea",
+"municipio": "sant boi de llobregat",
+"precio": 605,
+"metros": 89,
+"barrio": "centre",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"761d390d7ce6ce4c",
+"656b0d4c487c2c3e"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-d-anselm-clave-23/centre/sant-boi-de-llobregat/d4693b90-093d-4139-ad36-257c0971bdea/d"
+},
+{
+"clave": "habitaclia:d6dbd9a3-f6b3-4d41-bca8-c65ba47a0406",
+"municipio": "granollers",
+"precio": 505,
+"metros": 70,
+"barrio": "centre",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-guayaquil-73/centre/granollers/d6dbd9a3-f6b3-4d41-bca8-c65ba47a0406/d"
+},
+{
+"clave": "habitaclia:e79aeb6f-7c2b-4eab-a450-c2f02c7930cd",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "ciutat vella",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"3cb0a62624b7cf41"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/avinguda-del-portal-de-l-angel-7/ciutat-vella/barcelona-capital/e79aeb6f-7c2b-4eab-a450-c2f02c7930cd/d"
+},
+{
+"clave": "habitaclia:0a63acd9-f8a7-4455-8531-4b3c6240c09b",
+"municipio": "mataro",
+"precio": 505,
+"metros": 70,
+"barrio": "centre",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"1efabae6e7e9c9c9"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-sant-ramon-11/centre/mataro/0a63acd9-f8a7-4455-8531-4b3c6240c09b/d"
+},
+{
+"clave": "habitaclia:0d03fd99-494d-4158-a6f9-07b6281a42a8",
+"municipio": "gava",
+"precio": 405,
+"metros": 40,
+"barrio": "centre - estacio",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-d-artur-costa-43/centre-estacio/gava/0d03fd99-494d-4158-a6f9-07b6281a42a8/d"
+},
+{
+"clave": "habitaclia:13df6ec2-5c31-4044-b293-2266add4049e",
+"municipio": "vilanova i la geltru",
+"precio": 405,
+"metros": 40,
+"barrio": "barri del mar",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/passeig-del-carme-7/barri-del-mar/vilanova-i-la-geltru/13df6ec2-5c31-4044-b293-2266add4049e/d"
+},
+{
+"clave": "habitaclia:37873592-0a21-4bc1-b8b5-137a84f085ac",
+"municipio": "granollers",
+"precio": 405,
+"metros": 40,
+"barrio": "sota el cami ral",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"11c1c1d3a38705a7",
+"7076323636303109"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-princesa-66/sota-el-cami-ral/granollers/37873592-0a21-4bc1-b8b5-137a84f085ac/d"
+},
+{
+"clave": "habitaclia:3a9b2479-4116-451e-9ee0-629eed0f07ef",
+"municipio": "rubi",
+"precio": 405,
+"metros": 40,
+"barrio": "la serreta",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"5145717151f0d0c9"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-santa-rosa-7/la-serreta/rubi/3a9b2479-4116-451e-9ee0-629eed0f07ef/d"
+},
+{
+"clave": "habitaclia:96046549-98c7-441f-9664-fdbc42897c82",
+"municipio": "montcada i reixac",
+"precio": 605,
+"metros": 89,
+"barrio": "mas rampinyo - montcada nova - carrerada",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-lleida-25/mas-rampinyo-montcada-nova-carrerada/montcada-i-reixac/96046549-98c7-441f-9664-fdbc42897c82/d"
+},
+{
+"clave": "habitaclia:bc39b751-cdca-482b-987c-0f70633f27c4",
+"municipio": "sabadell",
+"precio": 405,
+"metros": 40,
+"barrio": "centre - sant oleguer",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"6323237373078323",
+"cfcfcfdfdece6ee9"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-ferran-casablancas-38/centre-sant-oleguer/sabadell/bc39b751-cdca-482b-987c-0f70633f27c4/d"
+},
+{
+"clave": "habitaclia:c61b72d9-a4c7-463d-b570-cffa9c28c174",
+"municipio": "viladecans",
+"precio": 605,
+"metros": 89,
+"barrio": "centre",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"8a2c081878d93969"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-pi-i-margall-18/centre/viladecans/c61b72d9-a4c7-463d-b570-cffa9c28c174/d"
+},
+{
+"clave": "habitaclia:c74ac5a9-0347-4601-a6b8-52b2bfed4769",
+"municipio": "el prat de llobregat",
+"precio": 505,
+"metros": 70,
+"barrio": "centre",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"e091caccccb8bcd4"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-vicente-ferrer-8/centre/el-prat-de-llobregat/c74ac5a9-0347-4601-a6b8-52b2bfed4769/d"
+},
+{
+"clave": "habitaclia:e2501a1e-cfd6-4992-9574-f2882318fbfa",
+"municipio": "barcelona",
+"precio": 605,
+"metros": 89,
+"barrio": "eixample",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"8a2c081878d93969"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/rambla-de-catalunya-65/eixample/barcelona-capital/e2501a1e-cfd6-4992-9574-f2882318fbfa/d"
+},
+{
+"clave": "habitaclia:e9fe626f-19b3-400a-b6ec-e5334b9ea06c",
+"municipio": "barcelona",
+"precio": 405,
+"metros": 40,
+"barrio": "eixample",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-pau-claris-78/eixample/barcelona-capital/e9fe626f-19b3-400a-b6ec-e5334b9ea06c/d"
+},
+{
+"clave": "habitaclia:ee0e87af-fd8e-4492-bb46-e024e800b9c1",
+"municipio": "barcelona",
+"precio": 405,
+"metros": 40,
+"barrio": "ciutat vella",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-nou-de-la-rambla-42/ciutat-vella/barcelona-capital/ee0e87af-fd8e-4492-bb46-e024e800b9c1/d"
+},
+{
+"clave": "habitaclia:f7c1da48-50d7-422d-ba15-d5dfc730c098",
+"municipio": "sant joan despi",
+"precio": 405,
+"metros": 40,
+"barrio": "les planes",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-josep-maria-trias-de-bes-3/les-planes/sant-joan-despi/f7c1da48-50d7-422d-ba15-d5dfc730c098/d"
+},
+{
+"clave": "habitaclia:520953a0-cf0c-405b-8cb9-281899130fd8",
+"municipio": "barcelona",
+"precio": 850,
+"metros": 40,
+"barrio": "sant marti",
+"habitaciones": 1,
+"telefono": "cef006108329d619",
+"fotos": [
+"2f1717171f8f4e8c",
+"6b16858d9dd95efd"
+],
+"particular": true,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-ramon-turro-24/sant-marti/barcelona-capital/520953a0-cf0c-405b-8cb9-281899130fd8/d"
+},
+{
+"clave": "fotocasa:191540027",
+"municipio": "montcada i reixac",
+"precio": 605,
+"metros": 89,
+"barrio": "mas rampinyo - montcada nova - carrerada",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/montcada-i-reixac/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191540027/d"
+},
+{
+"clave": "fotocasa:191540011",
+"municipio": "el masnou",
+"precio": 605,
+"metros": 89,
+"barrio": "centre",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/el-masnou/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191540011/d"
+},
+{
+"clave": "fotocasa:191539990",
+"municipio": "badalona",
+"precio": 605,
+"metros": 89,
+"barrio": "centre",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"18787c3c391a8a9f"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/badalona/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191539990/d"
+},
+{
+"clave": "fotocasa:191539949",
+"municipio": "sant boi de llobregat",
+"precio": 605,
+"metros": 89,
+"barrio": "centre",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"761d390d7ce6ce4c",
+"656b0d4c487c2c3e"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/sant-boi-de-llobregat/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191539949/d"
+},
+{
+"clave": "fotocasa:191539931",
+"municipio": "el prat de llobregat",
+"precio": 605,
+"metros": 89,
+"barrio": "estruch - eixample",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"3bd76372e3e5eaca"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/el-prat-de-llobregat/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191539931/d"
+},
+{
+"clave": "fotocasa:191539838",
+"municipio": "vilanova i la geltru",
+"precio": 405,
+"metros": 40,
+"barrio": "barri del mar",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/vilanova-i-la-geltru/ascensor-amueblado-se-aceptan-mascotas/191539838/d"
+},
+{
+"clave": "fotocasa:191539827",
+"municipio": "santa coloma de gramenet",
+"precio": 505,
+"metros": 70,
+"barrio": "can mariner",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/santa-coloma-de-gramenet/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191539827/d"
 }
 ],
 "correos": {
-"2026-11-30": 0
+"2026-11-30": 2
 },
 "errores_seguidos": {
 "habitaclia": 0,
@@ -10098,12 +10725,15 @@
 },
 "primera_vez": false,
 "fotos_genericas": [
+"019901215bc3921b",
 "030321d58dc1c786",
 "03243034343c1e9d",
+"03431303a7360207",
 "03c1c1c1c1c1d3f0",
 "0644458489311393",
 "070f0fcf13301a66",
 "0c0c1414140c2c2c",
+"0d3939393b23b110",
 "139796e4acfcbc9c",
 "1725355fdf3f868e",
 "196424040b072426",
@@ -10111,6 +10741,7 @@
 "1e4b1f715849199c",
 "1f05a5c6c6e3c3b3",
 "2d282c2425383066",
+"2f0a1233148c8d9d",
 "3313570323e03c7e",
 "3979610e0649c98c",
 "3c1b333d6262bc3e",
@@ -10122,14 +10753,20 @@
 "56505051216044c6",
 "5cbd999a27e79710",
 "60372f0c8e46c68e",
+"662e2a2024220826",
 "6b6ab763e18b4e76",
 "7232323836d6c871",
+"7cececeecece8be9",
 "86c34554c2fb7bc3",
 "b82838383e3e3f3f",
 "c143c31a193e3d1b",
 "c349494141c9e961",
 "cef3f3e3f3b3f0e7",
-"eb7ff0e5f6f5e5c4"
+"cfeeecdc58da3e2e",
+"d1dbdb47393b1399",
+"e0e0a4a4a0809e94",
+"eb7ff0e5f6f5e5c4",
+"fe1864348c387e3e"
 ],
 "resumen_pendiente": [
 {
@@ -10274,6 +10911,39 @@
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/manresa/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191539786/d",
 "motivo": "",
 "color": ""
+},
+{
+"precio": 850,
+"municipio": "Canet de Mar",
+"barrio": "",
+"metros": 55,
+"habitaciones": 2,
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/canet-de-mar/e7182180-f173-450e-9437-7a5f947800e9/d",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 605,
+"municipio": "El Masnou",
+"barrio": "Centre",
+"metros": 89,
+"habitaciones": 3,
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-sant-miquel-119/centre/el-masnou/6f62d201-2389-4c5d-9629-52fbf759f0ee/d",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 605,
+"municipio": "El Prat de Llobregat",
+"barrio": "Estruch - Eixample",
+"metros": 89,
+"habitaciones": 3,
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-barcelona-32/estruch-eixample/el-prat-de-llobregat/97c82899-fe67-4565-808d-58ce81e6ca3f/d",
+"motivo": "",
+"color": ""
 }
 ],
 "contactados": [
@@ -10367,10 +11037,26 @@
 "precio": 1000,
 "url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-corsega-707/sant-marti/barcelona-capital/1dfbec92-5b10-4fcf-8f8c-e9a3d064107e/d",
 "fecha": "2026-11-26"
+},
+{
+"destino": "b884d9d3ef04d0b0",
+"municipio": "Santa Coloma de Gramenet",
+"precio": 505,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-camprodon-18/can-mariner/santa-coloma-de-gramenet/58f16354-9eea-42c9-9a0b-9655ee034929/d",
+"fecha": "2026-11-30"
+},
+{
+"destino": "b884d9d3ef04d0b0",
+"municipio": "Montcada i Reixac",
+"precio": 605,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-lleida-25/mas-rampinyo-montcada-nova-carrerada/montcada-i-reixac/96046549-98c7-441f-9664-fdbc42897c82/d",
+"fecha": "2026-11-30"
 }
 ],
 "correos_destino": {
-"2026-11-30": {}
+"2026-11-30": {
+"b884d9d3ef04d0b0": 2
+}
 },
 "respuestas_vistas": [
 "1176e1aa9998da1a",
