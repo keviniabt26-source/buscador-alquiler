@@ -9159,6 +9159,21 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/ascensor-no-amueblado/191533136/d"
+},
+{
+"clave": "fotocasa:191533391",
+"municipio": "llinars del valles",
+"precio": 810,
+"metros": 60,
+"barrio": "",
+"habitaciones": 1,
+"telefono": "2efb2b490237c8b2",
+"fotos": [
+"7f8f1f13137f8f0f",
+"0b1d1d1d3d1d0f0b"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/llinars-del-valles/calefaccion-zona-comunitaria-television-internet-no-amueblado/191533391/d"
 }
 ],
 "correos": {
@@ -9214,6 +9229,17 @@
 "habitaciones": 3,
 "particular": true,
 "url": "https://www.habitaclia.com/alquiler/planta-intermedia/cardedeu/591d561b-2adc-45f4-b14d-bcc36964e5f5/d",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 810,
+"municipio": "Llinars del Vallès",
+"barrio": "",
+"metros": 60,
+"habitaciones": 1,
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/llinars-del-valles/calefaccion-zona-comunitaria-television-internet-no-amueblado/191533391/d",
 "motivo": "",
 "color": ""
 }
