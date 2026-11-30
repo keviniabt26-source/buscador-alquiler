@@ -9219,6 +9219,35 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/santa-coloma-de-gramenet/calefaccion-trastero-ascensor-amueblado-se-aceptan-mascotas/191534684/d"
+},
+{
+"clave": "fotocasa:191535523",
+"municipio": "barcelona",
+"precio": 870,
+"metros": 51,
+"barrio": "horta",
+"habitaciones": 2,
+"telefono": "e06c6b4004b2cf02",
+"fotos": [
+"ddd9ddbc98868a88",
+"1919119192d7c749"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/no-amueblado/191535523/d"
+},
+{
+"clave": "pisoscom:69243209736.996146",
+"municipio": "barcelona",
+"precio": 986,
+"metros": 68,
+"barrio": "sants-badal (distrito sants-montjuic. barcelona)",
+"habitaciones": 3,
+"telefono": "",
+"fotos": [
+"b28b9ddddd478f4f"
+],
+"particular": false,
+"url": "https://www.pisos.com/alquilar/piso-sants_badal-69243209736_996146/"
 }
 ],
 "correos": {
