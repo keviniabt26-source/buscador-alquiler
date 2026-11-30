@@ -9606,6 +9606,21 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/badalona/no-amueblado/191537238/d"
+},
+{
+"clave": "fotocasa:191531968",
+"municipio": "barcelona",
+"precio": 850,
+"metros": 40,
+"barrio": "el poblenou",
+"habitaciones": 1,
+"telefono": "cef006108329d619",
+"fotos": [
+"2f1717171f8f4e8c",
+"6b16858d9dd95efd"
+],
+"particular": true,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-ascensor-no-amueblado/191531968/d"
 }
 ],
 "correos": {
