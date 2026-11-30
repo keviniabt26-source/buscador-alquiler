@@ -9860,6 +9860,81 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/rubi/aire-acondicionado-calefaccion-parking-terraza-ascensor-amueblado/191538982/d"
+},
+{
+"clave": "fotocasa:191539468",
+"municipio": "barcelona",
+"precio": 605,
+"metros": 89,
+"barrio": "dreta de l'eixample",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"8a2c081878d93969",
+"019901215bc3921b"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191539468/d"
+},
+{
+"clave": "fotocasa:191539399",
+"municipio": "castelldefels",
+"precio": 505,
+"metros": 70,
+"barrio": "centre",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"8d8c87052727c763",
+"d1dbdb47393b1399"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/castelldefels/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191539399/d"
+},
+{
+"clave": "fotocasa:191539390",
+"municipio": "santa coloma de gramenet",
+"precio": 405,
+"metros": 40,
+"barrio": "can mariner",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"75646421293313c2",
+"662e2a2024220826"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/santa-coloma-de-gramenet/ascensor-amueblado-se-aceptan-mascotas/191539390/d"
+},
+{
+"clave": "fotocasa:191539384",
+"municipio": "sant boi de llobregat",
+"precio": 505,
+"metros": 70,
+"barrio": "centre",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"ec47676379743417",
+"1efabae6e7e9c9c9"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/sant-boi-de-llobregat/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191539384/d"
+},
+{
+"clave": "fotocasa:191539267",
+"municipio": "terrassa",
+"precio": 505,
+"metros": 70,
+"barrio": "barri del centre",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"d9d8cdcdcfcf1999",
+"03431303a7360207"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/terrassa/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191539267/d"
 }
 ],
 "correos": {
