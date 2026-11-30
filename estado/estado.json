@@ -9935,6 +9935,156 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/terrassa/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191539267/d"
+},
+{
+"clave": "fotocasa:191539800",
+"municipio": "sabadell",
+"precio": 605,
+"metros": 89,
+"barrio": "centre",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"fe1864348c387e3e",
+"019901215bc3921b"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/sabadell/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191539800/d"
+},
+{
+"clave": "fotocasa:191539790",
+"municipio": "terrassa",
+"precio": 505,
+"metros": 70,
+"barrio": "sant pere",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"d9d8cdcdcfcf1999",
+"7b1291d3539391bb"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/terrassa/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191539790/d"
+},
+{
+"clave": "fotocasa:191539786",
+"municipio": "manresa",
+"precio": 605,
+"metros": 89,
+"barrio": "centre - passeig i rodalies",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"761d390d7ce6ce4c",
+"18787c3c391a8a9f"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/manresa/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191539786/d"
+},
+{
+"clave": "fotocasa:191539702",
+"municipio": "vilanova i la geltru",
+"precio": 405,
+"metros": 40,
+"barrio": "centre vila",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"11c1c1d3a38705a7",
+"7076323636303109"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/vilanova-i-la-geltru/ascensor-amueblado-se-aceptan-mascotas/191539702/d"
+},
+{
+"clave": "fotocasa:191539670",
+"municipio": "sitges",
+"precio": 505,
+"metros": 70,
+"barrio": "centre",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"d9d8cdcdcfcf1999",
+"03431303a7360207"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/sitges/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191539670/d"
+},
+{
+"clave": "fotocasa:191539666",
+"municipio": "sant cugat del valles",
+"precio": 405,
+"metros": 40,
+"barrio": "sant domenec",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"cfeeecdc58da3e2e",
+"662e2a2024220826"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/sant-cugat-del-valles/ascensor-amueblado-se-aceptan-mascotas/191539666/d"
+},
+{
+"clave": "fotocasa:191539651",
+"municipio": "rubi",
+"precio": 405,
+"metros": 40,
+"barrio": "la serreta",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"5145717151f0d0c9",
+"cfeeecdc58da3e2e"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/rubi/ascensor-amueblado-se-aceptan-mascotas/191539651/d"
+},
+{
+"clave": "fotocasa:191539640",
+"municipio": "sant joan despi",
+"precio": 405,
+"metros": 40,
+"barrio": "les planes",
+"habitaciones": 1,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"e0e0a4a4a0809e94",
+"7cececeecece8be9"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/sant-joan-despi/ascensor-amueblado-se-aceptan-mascotas/191539640/d"
+},
+{
+"clave": "fotocasa:191539600",
+"municipio": "sant boi de llobregat",
+"precio": 505,
+"metros": 70,
+"barrio": "marianao",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"7c0383d09cc8c2e3",
+"121131b6b686da92"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/sant-boi-de-llobregat/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191539600/d"
+},
+{
+"clave": "fotocasa:191539560",
+"municipio": "barcelona",
+"precio": 505,
+"metros": 70,
+"barrio": "barri gotic",
+"habitaciones": 2,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"3cb0a62624b7cf41",
+"d1dbdb47393b1399"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-parking-ascensor-amueblado-television-se-aceptan-mascotas-internet/191539560/d"
 }
 ],
 "correos": {
@@ -10111,6 +10261,17 @@
 "habitaciones": 2,
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/manresa/ascensor-no-amueblado/191539005/d",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 605,
+"municipio": "Manresa",
+"barrio": "Centre - Passeig i Rodalies",
+"metros": 89,
+"habitaciones": 3,
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/manresa/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191539786/d",
 "motivo": "",
 "color": ""
 }
