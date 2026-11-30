@@ -11236,6 +11236,65 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/terrassa/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191540762/d"
+},
+{
+"clave": "fotocasa:191540940",
+"municipio": "barcelona",
+"precio": 605,
+"metros": 89,
+"barrio": "el baix guinardo",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"761d390d7ce6ce4c",
+"3bd76372e3e5eaca"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191540940/d"
+},
+{
+"clave": "fotocasa:191540900",
+"municipio": "barcelona",
+"precio": 605,
+"metros": 89,
+"barrio": "el camp d'en grassot i gracia nova",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"8a2c081878d93969",
+"3bd76372e3e5eaca"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191540900/d"
+},
+{
+"clave": "fotocasa:191540893",
+"municipio": "barcelona",
+"precio": 605,
+"metros": 89,
+"barrio": "pedralbes",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"18787c3c391a8a9f"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191540893/d"
+},
+{
+"clave": "fotocasa:191540890",
+"municipio": "barcelona",
+"precio": 605,
+"metros": 89,
+"barrio": "dreta de l'eixample",
+"habitaciones": 3,
+"telefono": "28c6fd1ee6bb3322",
+"fotos": [
+"761d390d7ce6ce4c",
+"3bd76372e3e5eaca"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-parking-ascensor-patio-amueblado-television-se-aceptan-mascotas-internet/191540890/d"
 }
 ],
 "correos": {
