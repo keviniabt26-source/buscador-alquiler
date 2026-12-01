@@ -12351,6 +12351,34 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/sabadell/calefaccion-no-amueblado/191547213/d"
+},
+{
+"clave": "pisoscom:70022086120.109200",
+"municipio": "sabadell",
+"precio": 715,
+"metros": 70,
+"barrio": "ca n'oriac (sabadell)",
+"habitaciones": 3,
+"telefono": "",
+"fotos": [
+"cedc9ddf97bf7c7e"
+],
+"particular": false,
+"url": "https://www.pisos.com/alquilar/piso-ca_noriac-70022086120_109200/"
+},
+{
+"clave": "pisoscom:70063027693.109200",
+"municipio": "barcelona",
+"precio": 708,
+"metros": 40,
+"barrio": "hostafrancs (distrito sants-montjuic. barcelona)",
+"habitaciones": 2,
+"telefono": "",
+"fotos": [
+"1313434343839313"
+],
+"particular": false,
+"url": "https://www.pisos.com/alquilar/piso-sants_montjuic_hostafrancs-70063027693_109200/"
 }
 ],
 "correos": {
