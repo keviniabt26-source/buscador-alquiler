@@ -11997,10 +11997,98 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/esparreguera/no-amueblado/191498395/d"
+},
+{
+"clave": "habitaclia:bc344cc1-aaba-4c36-9d15-9ecee1e9c448",
+"municipio": "barcelona",
+"precio": 800,
+"metros": 50,
+"barrio": "sant andreu",
+"habitaciones": 2,
+"telefono": "26d89d41486b8c67",
+"fotos": [
+"169696266466c2ea",
+"11818b9a95cbde1e"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-juan-de-garay/sant-andreu/barcelona-capital/bc344cc1-aaba-4c36-9d15-9ecee1e9c448/d"
+},
+{
+"clave": "habitaclia:dca82b47-f483-46ab-9085-52cf08b68b2d",
+"municipio": "barcelona",
+"precio": 825,
+"metros": 39,
+"barrio": "ciutat vella",
+"habitaciones": 2,
+"telefono": "a5cc04cc873f9f76",
+"fotos": [
+"e0ece4dcd0e4c4cc",
+"e4e4d8d8e8eccccc"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/calle-sant-climent/ciutat-vella/barcelona-capital/dca82b47-f483-46ab-9085-52cf08b68b2d/d"
+},
+{
+"clave": "fotocasa:191543616",
+"municipio": "barcelona",
+"precio": 800,
+"metros": 50,
+"barrio": "navas",
+"habitaciones": 2,
+"telefono": "26d89d41486b8c67",
+"fotos": [
+"169696266466c2ea",
+"11818b9a95cbde1e"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-calefaccion-amueblado/191543616/d"
+},
+{
+"clave": "fotocasa:191543609",
+"municipio": "barcelona",
+"precio": 825,
+"metros": 39,
+"barrio": "el raval",
+"habitaciones": 2,
+"telefono": "a5cc04cc873f9f76",
+"fotos": [
+"e0ece4dcd0e4c4cc",
+"e4e4d8d8e8eccccc"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/aire-acondicionado-amueblado/191543609/d"
+},
+{
+"clave": "pisoscom:70057079373.106700",
+"municipio": "manresa",
+"precio": 850,
+"metros": 54,
+"barrio": "centre-passeig i rodalies (manresa)",
+"habitaciones": 2,
+"telefono": "",
+"fotos": [
+"3d1f0e2f9b23e7cf"
+],
+"particular": false,
+"url": "https://www.pisos.com/alquilar/piso-centre_passeig_i_rodalies08241-70057079373_106700/"
+},
+{
+"clave": "pisoscom:70042148037.518209",
+"municipio": "barcelona",
+"precio": 825,
+"metros": 39,
+"barrio": "el raval (distrito ciutat vella. barcelona)",
+"habitaciones": 2,
+"telefono": "",
+"fotos": [
+"cf43473b31334343"
+],
+"particular": false,
+"url": "https://www.pisos.com/alquilar/piso-el_raval08001-70042148037_518209/"
 }
 ],
 "correos": {
-"2026-12-01": 0
+"2026-12-01": 1
 },
 "errores_seguidos": {
 "habitaclia": 0,
@@ -12207,10 +12295,19 @@
 "precio": 605,
 "url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-lleida-25/mas-rampinyo-montcada-nova-carrerada/montcada-i-reixac/96046549-98c7-441f-9664-fdbc42897c82/d",
 "fecha": "2026-11-30"
+},
+{
+"destino": "73ada2b88f7a6770",
+"municipio": "Barcelona Capital",
+"precio": 800,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-juan-de-garay/sant-andreu/barcelona-capital/bc344cc1-aaba-4c36-9d15-9ecee1e9c448/d",
+"fecha": "2026-12-01"
 }
 ],
 "correos_destino": {
-"2026-12-01": {}
+"2026-12-01": {
+"73ada2b88f7a6770": 1
+}
 },
 "respuestas_vistas": [
 "03b4079ed133ba67",
