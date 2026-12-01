@@ -12100,6 +12100,20 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/l-hospitalet-de-llobregat/no-amueblado/191544485/d"
+},
+{
+"clave": "pisoscom:60056263962.501283",
+"municipio": "manresa",
+"precio": 750,
+"metros": 60,
+"barrio": "ctra. de santpedor-bases de manresa (manresa)",
+"habitaciones": 2,
+"telefono": "",
+"fotos": [
+"aaa8a8787f1e3f6f"
+],
+"particular": false,
+"url": "https://www.pisos.com/alquilar/piso-ctra_de_santpedor_bases_de_manresa08243-60056263962_501283/"
 }
 ],
 "correos": {
@@ -12201,6 +12215,17 @@
 "habitaciones": 4,
 "particular": false,
 "url": "https://www.habitaclia.com/alquiler/casa-adosada/els-monjos/santa-margarida-i-els-monjos/8b1bdf2b-4bc1-4959-94f5-ec68c9ff9d99/d",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 750,
+"municipio": "Manresa",
+"barrio": "Ctra. de Santpedor-Bases de Manresa (Manresa)",
+"metros": 60,
+"habitaciones": 2,
+"particular": false,
+"url": "https://www.pisos.com/alquilar/piso-ctra_de_santpedor_bases_de_manresa08243-60056263962_501283/",
 "motivo": "",
 "color": ""
 }
