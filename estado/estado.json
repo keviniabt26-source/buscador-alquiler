@@ -11943,7 +11943,7 @@
 }
 ],
 "correos": {
-"2026-11-30": 2
+"2026-12-01": 0
 },
 "errores_seguidos": {
 "habitaclia": 0,
@@ -12120,9 +12120,7 @@
 }
 ],
 "correos_destino": {
-"2026-11-30": {
-"b884d9d3ef04d0b0": 2
-}
+"2026-12-01": {}
 },
 "respuestas_vistas": [
 "1176e1aa9998da1a",
