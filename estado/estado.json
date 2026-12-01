@@ -12231,10 +12231,130 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/caldes-de-montbui/aire-acondicionado-terraza-amueblado/191547014/d"
+},
+{
+"clave": "habitaclia:3dc28ba1-1b7a-436e-bc54-cbbbbe0143b3",
+"municipio": "barcelona",
+"precio": 708,
+"metros": 40,
+"barrio": "sants - montjuic",
+"habitaciones": 2,
+"telefono": "8957c98c2d2272da",
+"fotos": [
+"1313434343839313",
+"3865652d17597070"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/herenni/sants-montjuic/barcelona-capital/3dc28ba1-1b7a-436e-bc54-cbbbbe0143b3/d"
+},
+{
+"clave": "habitaclia:2745f8d4-b216-4ce2-aab1-0dd1d06b0c24",
+"municipio": "vallgorguina",
+"precio": 950,
+"metros": 90,
+"barrio": "",
+"habitaciones": 3,
+"telefono": "2dcb8b20cc71a871",
+"fotos": [
+"ff3f9edede9effff",
+"c1c1c9c9d9c90939"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/vallgorguina/2745f8d4-b216-4ce2-aab1-0dd1d06b0c24/d"
+},
+{
+"clave": "habitaclia:c1c46eb7-3c1a-46e3-8a42-627585984c7e",
+"municipio": "sabadell",
+"precio": 715,
+"metros": 70,
+"barrio": "ca n'oriac - sector nord",
+"habitaciones": 3,
+"telefono": "8957c98c2d2272da",
+"fotos": [
+"cedc9ddf9fbf7c7e",
+"b2b2b29286ade48c"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/de-mauberme/ca-n-oriac-sector-nord/sabadell/c1c46eb7-3c1a-46e3-8a42-627585984c7e/d"
+},
+{
+"clave": "habitaclia:6d25cdcb-e492-4d6d-a409-b1bbe3a8fdb4",
+"municipio": "sabadell",
+"precio": 943,
+"metros": 63,
+"barrio": "centre - sant oleguer",
+"habitaciones": 2,
+"telefono": "474dbcc308e22be7",
+"fotos": [
+"b7b7b3b2fd6f6fef",
+"0e0f9a10143c746c"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/centre-sant-oleguer/sabadell/6d25cdcb-e492-4d6d-a409-b1bbe3a8fdb4/d"
+},
+{
+"clave": "habitaclia:e6d8c45a-7934-48f7-8064-531e342bad41",
+"municipio": "caldes de montbui",
+"precio": 834,
+"metros": 99,
+"barrio": "",
+"habitaciones": 4,
+"telefono": "c3a8151976ee8333",
+"fotos": [
+"130747670f0f0e0f",
+"2610124272022248"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/caldes-de-montbui/e6d8c45a-7934-48f7-8064-531e342bad41/d"
+},
+{
+"clave": "habitaclia:5719474c-a334-4aa6-af54-326da50c13b4",
+"municipio": "granollers",
+"precio": 650,
+"metros": 70,
+"barrio": "centre",
+"habitaciones": 3,
+"telefono": "afffd458e2b95c0c",
+"fotos": [
+"3efef7f1707c7c7e",
+"45656bebe4200c6c"
+],
+"particular": true,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/av-sant-esteve-10/centre/granollers/5719474c-a334-4aa6-af54-326da50c13b4/d"
+},
+{
+"clave": "habitaclia:a97fa043-dff5-49ef-8cad-7e475981aacf",
+"municipio": "sant feliu de llobregat",
+"precio": 650,
+"metros": 40,
+"barrio": "roses - castellbell",
+"habitaciones": 1,
+"telefono": "e7f6be64c12718a9",
+"fotos": [
+"e8c0d3c3c2d39101",
+"0d0c0c1c1c3d3d31"
+],
+"particular": true,
+"url": "https://www.habitaclia.com/alquiler/estudio/carrer-santiago-russinyol-4/roses-castellbell/sant-feliu-de-llobregat/a97fa043-dff5-49ef-8cad-7e475981aacf/d"
+},
+{
+"clave": "fotocasa:191547213",
+"municipio": "sabadell",
+"precio": 715,
+"metros": 70,
+"barrio": "ca n'oriac",
+"habitaciones": 3,
+"telefono": "8957c98c2d2272da",
+"fotos": [
+"cedc9ddf9fbf7c7e",
+"b2b2b29286ade48c"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/sabadell/calefaccion-no-amueblado/191547213/d"
 }
 ],
 "correos": {
-"2026-12-01": 1
+"2026-12-01": 2
 },
 "errores_seguidos": {
 "habitaclia": 0,
@@ -12378,6 +12498,28 @@
 "url": "https://www.pisos.com/alquilar/piso-sallent_centro_urbano-52492807_500010/",
 "motivo": "",
 "color": ""
+},
+{
+"precio": 950,
+"municipio": "Vallgorguina",
+"barrio": "",
+"metros": 90,
+"habitaciones": 3,
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/vallgorguina/2745f8d4-b216-4ce2-aab1-0dd1d06b0c24/d",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 650,
+"municipio": "Granollers",
+"barrio": "Centre",
+"metros": 70,
+"habitaciones": 3,
+"particular": true,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/av-sant-esteve-10/centre/granollers/5719474c-a334-4aa6-af54-326da50c13b4/d",
+"motivo": "",
+"color": ""
 }
 ],
 "contactados": [
@@ -12492,11 +12634,19 @@
 "precio": 800,
 "url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-de-juan-de-garay/sant-andreu/barcelona-capital/bc344cc1-aaba-4c36-9d15-9ecee1e9c448/d",
 "fecha": "2026-12-01"
+},
+{
+"destino": "8c9c594df661be9d",
+"municipio": "Sabadell",
+"precio": 715,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/de-mauberme/ca-n-oriac-sector-nord/sabadell/c1c46eb7-3c1a-46e3-8a42-627585984c7e/d",
+"fecha": "2026-12-01"
 }
 ],
 "correos_destino": {
 "2026-12-01": {
-"73ada2b88f7a6770": 1
+"73ada2b88f7a6770": 1,
+"8c9c594df661be9d": 1
 }
 },
 "respuestas_vistas": [
