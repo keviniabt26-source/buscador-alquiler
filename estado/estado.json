@@ -12173,6 +12173,34 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/barcelona-capital/amueblado/191545893/d"
+},
+{
+"clave": "pisoscom:808794485.500010",
+"municipio": "balsareny",
+"precio": 625,
+"metros": 50,
+"barrio": "balsareny",
+"habitaciones": 1,
+"telefono": "",
+"fotos": [
+"3e3e36b2341c3436"
+],
+"particular": false,
+"url": "https://www.pisos.com/alquilar/piso-balsareny_centro_urbano-808794485_500010/"
+},
+{
+"clave": "pisoscom:52492807.500010",
+"municipio": "sallent",
+"precio": 560,
+"metros": 40,
+"barrio": "sallent",
+"habitaciones": 1,
+"telefono": "",
+"fotos": [
+"d018b070f0e80c08"
+],
+"particular": false,
+"url": "https://www.pisos.com/alquilar/piso-sallent_centro_urbano-52492807_500010/"
 }
 ],
 "correos": {
@@ -12296,6 +12324,28 @@
 "habitaciones": 4,
 "particular": false,
 "url": "https://www.pisos.com/alquilar/piso-caldes_de_montbui_centro_urbano-70058287440_417500/",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 625,
+"municipio": "Balsareny",
+"barrio": "Balsareny",
+"metros": 50,
+"habitaciones": 1,
+"particular": false,
+"url": "https://www.pisos.com/alquilar/piso-balsareny_centro_urbano-808794485_500010/",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 560,
+"municipio": "Sallent",
+"barrio": "Sallent",
+"metros": 40,
+"habitaciones": 1,
+"particular": false,
+"url": "https://www.pisos.com/alquilar/piso-sallent_centro_urbano-52492807_500010/",
 "motivo": "",
 "color": ""
 }
