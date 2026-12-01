@@ -12129,6 +12129,35 @@
 ],
 "particular": false,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/sabadell/calefaccion-parking-ascensor/191545137/d"
+},
+{
+"clave": "fotocasa:191545610",
+"municipio": "l'hospitalet de llobregat",
+"precio": 950,
+"metros": 40,
+"barrio": "collblanc",
+"habitaciones": 1,
+"telefono": "b20fde0f72bb309f",
+"fotos": [
+"e3672de2c9999c9e",
+"66fa5a5c5cdc0c2c"
+],
+"particular": false,
+"url": "https://www.fotocasa.es/es/alquiler/vivienda/l-hospitalet-de-llobregat/no-amueblado/191545610/d"
+},
+{
+"clave": "pisoscom:70058287440.417500",
+"municipio": "caldes de montbui",
+"precio": 834,
+"metros": 99,
+"barrio": "caldes de montbui",
+"habitaciones": 4,
+"telefono": "",
+"fotos": [
+"1307476f0f0f0e0f"
+],
+"particular": false,
+"url": "https://www.pisos.com/alquilar/piso-caldes_de_montbui_centro_urbano-70058287440_417500/"
 }
 ],
 "correos": {
@@ -12241,6 +12270,17 @@
 "habitaciones": 2,
 "particular": false,
 "url": "https://www.pisos.com/alquilar/piso-ctra_de_santpedor_bases_de_manresa08243-60056263962_501283/",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 834,
+"municipio": "Caldes de Montbui",
+"barrio": "Caldes de Montbui",
+"metros": 99,
+"habitaciones": 4,
+"particular": false,
+"url": "https://www.pisos.com/alquilar/piso-caldes_de_montbui_centro_urbano-70058287440_417500/",
 "motivo": "",
 "color": ""
 }
