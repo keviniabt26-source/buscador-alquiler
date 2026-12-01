@@ -11967,6 +11967,21 @@
 "fotos": [],
 "particular": true,
 "url": "https://www.habitaclia.com/alquiler/planta-intermedia/corbera-de-llobregat/6e75e539-0f32-4ef5-98d4-62d912484c06/d"
+},
+{
+"clave": "habitaclia:8b1bdf2b-4bc1-4959-94f5-ec68c9ff9d99",
+"municipio": "santa margarida i els monjos",
+"precio": 995,
+"metros": 200,
+"barrio": "els monjos",
+"habitaciones": 4,
+"telefono": "14c6e208cf349037",
+"fotos": [
+"012361e9e3e14181",
+"b4e474486ce040a0"
+],
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/casa-adosada/els-monjos/santa-margarida-i-els-monjos/8b1bdf2b-4bc1-4959-94f5-ec68c9ff9d99/d"
 }
 ],
 "correos": {
@@ -12057,6 +12072,17 @@
 "habitaciones": 1,
 "particular": true,
 "url": "https://www.habitaclia.com/alquiler/planta-intermedia/corbera-de-llobregat/6e75e539-0f32-4ef5-98d4-62d912484c06/d",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 995,
+"municipio": "Santa Margarida I Els Monjos",
+"barrio": "Els Monjos",
+"metros": 200,
+"habitaciones": 4,
+"particular": false,
+"url": "https://www.habitaclia.com/alquiler/casa-adosada/els-monjos/santa-margarida-i-els-monjos/8b1bdf2b-4bc1-4959-94f5-ec68c9ff9d99/d",
 "motivo": "",
 "color": ""
 }
@@ -12189,6 +12215,7 @@
 "8302900244aabff6",
 "8a6367eb6dceda82",
 "a878ff543eb0a409",
+"aa72ed1bd512d943",
 "cb5f505e3d57b581",
 "d16b6b9f2dd43f5e",
 "dea405cfb8b0a62b",
