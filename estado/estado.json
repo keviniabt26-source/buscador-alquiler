@@ -11940,6 +11940,33 @@
 ],
 "particular": true,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/manresa/calefaccion-ascensor-amueblado/191535821/d"
+},
+{
+"clave": "habitaclia:c6d703b2-a923-4684-ba3d-6778c3713671",
+"municipio": "guardiola de bergueda",
+"precio": 580,
+"metros": 75,
+"barrio": "",
+"habitaciones": 2,
+"telefono": "90349efe33181899",
+"fotos": [
+"07266273a3bbdb5f",
+"d1e373272723c1c5"
+],
+"particular": true,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/guardiola-de-bergueda/c6d703b2-a923-4684-ba3d-6778c3713671/d"
+},
+{
+"clave": "habitaclia:6e75e539-0f32-4ef5-98d4-62d912484c06",
+"municipio": "corbera de llobregat",
+"precio": 950,
+"metros": 60,
+"barrio": "",
+"habitaciones": 1,
+"telefono": "6aaf2057a0f413db",
+"fotos": [],
+"particular": true,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/corbera-de-llobregat/6e75e539-0f32-4ef5-98d4-62d912484c06/d"
 }
 ],
 "correos": {
@@ -12008,6 +12035,28 @@
 "habitaciones": 1,
 "particular": true,
 "url": "https://www.fotocasa.es/es/alquiler/vivienda/manresa/calefaccion-ascensor-amueblado/191535821/d",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 580,
+"municipio": "Guardiola de Berguedà",
+"barrio": "",
+"metros": 75,
+"habitaciones": 2,
+"particular": true,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/guardiola-de-bergueda/c6d703b2-a923-4684-ba3d-6778c3713671/d",
+"motivo": "",
+"color": ""
+},
+{
+"precio": 950,
+"municipio": "Corbera de Llobregat",
+"barrio": "",
+"metros": 60,
+"habitaciones": 1,
+"particular": true,
+"url": "https://www.habitaclia.com/alquiler/planta-intermedia/corbera-de-llobregat/6e75e539-0f32-4ef5-98d4-62d912484c06/d",
 "motivo": "",
 "color": ""
 }
